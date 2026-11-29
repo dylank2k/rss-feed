@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Newsapp 新闻简报</title><link>https://dylank2k.github.io/rss-feed/</link><description>新闻摘要与原文链接</description><language>zh-CN</language><atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://dylank2k.github.io/rss-feed/feed.xml" rel="self" type="application/rss+xml"/><item><title>Microplastics in Household Dust</title><link>https://idw-online.de/en/news881452</link><description>### 概览
+<rss version="2.0"><channel><title>Newsapp 新闻简报</title><link>https://dylank2k.github.io/rss-feed/</link><description>新闻摘要与原文链接</description><language>zh-CN</language><atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://dylank2k.github.io/rss-feed/feed.xml" rel="self" type="application/rss+xml"/><item><title>Migrating our Messages API to Rust</title><link>https://www.anthropic.com/research/migrating-api-to-rust</link><description>### 概览
+
+- **主题：** Anthropic 将 Messages API 从 Python 迁移至 Rust 的技术实践与工程挑战。
+- **核心内容：** 该 API 流量在 2024 年初至 2026 年秋季增长约 1,800 倍。迁移后，每请求 CPU 使用量减少约 70%，首个 token 的中位时间缩短约 20%。团队利用 Claude 编写了合并代码的 80% 以上，并通过构建本地沙箱与影子生产流量的验证循环解决迁移中的复杂性问题。
+- **关键启示：** 在大规模 API 迁移中，结合自动化代理（Claude）与人类关键判断的混合验证体系，能有效处理非确定性模型带来的差异，实现性能显著提升。
+
+### 深度要点
+
+- **性能提升与背景：** 迁移旨在应对流量激增（1,800 倍增长）。Rust 实现使每请求 CPU 使用量降低约 70%，中位首 token 时间缩短约 20%。早期尝试仅重写解析代码仅降低 8%-10% CPU 使用率，因 Python/Rust 间频繁交叉调用导致复杂性，最终决定全量迁移。
+- **验证策略与差异定位：** 由于 Claude 的非确定性，团队采用 Checkpointing 和 Fingerprint 技术，通过比较模型调用前后各阶段状态来定位差异。初期 Rust API 通过约 98% 测试，但生产流量中仅约 1/4 输入与 Python 版本匹配，主要差异源于 JSON 工具调用中特定字符（如 emoji）的转义处理不同。
+- **自动化验证循环：** 团队建立双循环验证体系：快速内部循环（云沙箱本地检查，耗时 &amp;lt;1 秒）和慢速外部循环（生产环境验证）。通过每 10-30 分钟运行脚本分组差异记录，仅在新类型出现时通知协调 Claude 代理，实现高效迭代。
+- **人机协作演变：** 2024 年曾有工程师反对重写，但至 2026 年 5 月，Claude 已编写 80% 以上合并代码。工程师角色从直接编码转向边缘判断，例如拒绝无法解决服务调用问题的临时方案，并批准代理提出的规则写入 CLAUDE.md。
+- **代理处理审查流程：** 六月，一个代理处理了约 60 条审查评论，将重复问题分组并提出规则，经工程师编辑批准后纳入 CLAUDE.md。这一过程体现了从指导 Claude 到 Claude 自我指导的工作模式转变，最终由人类负责关键决策。</description><guid isPermaLink="false">urn:newsapp:5087a667afaf7118c03e5dc115f99f3ad771653f8b650086ad5f021cdd73cda3</guid><pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate></item><item><title>Microplastics in Household Dust</title><link>https://idw-online.de/en/news881452</link><description>### 概览
 
 - **主题：** 荷兰-德国团队研究揭示家庭灰尘中微塑料的组成、沉降量及潜在健康风险。
 - **核心内容：** 对乌得勒支105户家庭的208个灰尘样本分析显示，PET在99.5%的样本中占主导地位，室内微塑料平均沉降量为每平方米每天35微克。研究发现频繁吸尘反而导致聚碳酸酯（PC）浓度增加，且窗帘与高塑料颗粒水平相关。
