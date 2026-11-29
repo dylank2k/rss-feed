@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Newsapp RSS 测试</title>
+    <link>https://dylank2k.github.io/rss-feed/</link>
+    <description>验证 RSS 阅读器能否订阅 Newsapp。</description>
+    <language>zh-CN</language>
+    <item>
+      <title>第一条 RSS 测试消息</title>
+      <link>https://dylank2k.github.io/rss-feed/#test-item</link>
+      <description>如果你在阅读器里看到这条消息，说明首次抓取成功。</description>
+      <guid isPermaLink="false">urn:newsapp:rss-test:1</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
