@@ -1,16 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
-  <channel>
-    <title>Newsapp RSS 测试</title>
-    <link>https://dylank2k.github.io/rss-feed/</link>
-    <description>验证 RSS 阅读器能否订阅 Newsapp。</description>
-    <language>zh-CN</language>
-    <item>
-      <title>第一条 RSS 测试消息</title>
-      <link>https://dylank2k.github.io/rss-feed/#test-item</link>
-      <description>如果你在阅读器里看到这条消息，说明首次抓取成功。</description>
-      <guid isPermaLink="false">urn:newsapp:rss-test:1</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-  </channel>
-</rss>
+<rss version="2.0"><channel><title>Newsapp 新闻简报</title><link>https://dylank2k.github.io/rss-feed/</link><description>新闻摘要与原文链接</description><language>zh-CN</language><atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://dylank2k.github.io/rss-feed/feed.xml" rel="self" type="application/rss+xml"/><item><title>Microplastics in Household Dust</title><link>https://idw-online.de/en/news881452</link><description>### 概览
+
+- **主题：** 荷兰-德国团队研究揭示家庭灰尘中微塑料的组成、沉降量及潜在健康风险。
+- **核心内容：** 对乌得勒支105户家庭的208个灰尘样本分析显示，PET在99.5%的样本中占主导地位，室内微塑料平均沉降量为每平方米每天35微克。研究发现频繁吸尘反而导致聚碳酸酯（PC）浓度增加，且窗帘与高塑料颗粒水平相关。
+- **关键启示：** 鉴于人类每天约90%的时间在室内暴露，且呼吸量巨大，室内微塑料吸入风险显著；随着全球塑料使用量预计激增，该研究对评估长期健康影响至关重要。
+
+### 深度要点
+
+- **研究设计与样本分析：** 由Amanda Durkin和Scholz-Böttcher领导的研究招募了105名18至45岁的女性志愿者，在四周内使用直径12厘米的培养皿收集灰尘，并采用热解-气相色谱-质谱联用（pyrolysis-GC-MS）技术进行分析，成果发表于《Journal of Hazardous Materials Advances》。
+- **微塑料组成与沉降量：** PET是室内灰尘中最主要的微塑料类型，存在于99.5%的样本中；平均沉降量测定为每平方米每天35微克，量化了室内环境的微塑料负荷。
+- **清洁习惯的意外影响：** 研究指出频繁吸尘并未减少所有微塑料，反而导致灰尘中聚碳酸酯（PC）浓度增加，这可能暗示清洁过程导致微塑料破碎或重新分布，而非彻底清除。
+- **室内环境关联因素：** 窗帘的存在与较高的塑料颗粒水平显著相关，提示纺织品可能是室内微塑料的重要来源或滞留介质。
+- **暴露风险量化：** 尽管单次沉降量看似微小，但人类每天呼吸超过10,000升空气，且约90%的时间处于室内环境，这使得吸入途径成为微塑料暴露的主要风险渠道。
+- **后续验证与宏观背景：** 研究团队计划测试40份去活性血液样本，以验证灰尘中的塑料类型是否进入人体血液；结合预测全球塑料使用量到2060年将是2019年三倍的趋势，该研究凸显了监测室内微塑料暴露的紧迫性。</description><guid isPermaLink="false">urn:newsapp:280d7b0e8aa6411985d3a8cc25dde85f0d5dde2457e01c1ce385aaf8ce5b130c</guid><pubDate>Sun, 29 Nov 2026 17:48:42 GMT</pubDate></item></channel></rss>
