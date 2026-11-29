@@ -1,27 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Newsapp 新闻简报</title><link>https://dylank2k.github.io/rss-feed/</link><description>新闻摘要与原文链接</description><language>zh-CN</language><atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://dylank2k.github.io/rss-feed/feed.xml" rel="self" type="application/rss+xml"/><item><title>Migrating our Messages API to Rust</title><link>https://www.anthropic.com/research/migrating-api-to-rust</link><description>### 概览
-
-- **主题：** Anthropic 将 Messages API 从 Python 迁移至 Rust 的技术实践与工程挑战。
-- **核心内容：** 该 API 流量在 2024 年初至 2026 年秋季增长约 1,800 倍。迁移后，每请求 CPU 使用量减少约 70%，首个 token 的中位时间缩短约 20%。团队利用 Claude 编写了合并代码的 80% 以上，并通过构建本地沙箱与影子生产流量的验证循环解决迁移中的复杂性问题。
-- **关键启示：** 在大规模 API 迁移中，结合自动化代理（Claude）与人类关键判断的混合验证体系，能有效处理非确定性模型带来的差异，实现性能显著提升。
-
-### 深度要点
-
-- **性能提升与背景：** 迁移旨在应对流量激增（1,800 倍增长）。Rust 实现使每请求 CPU 使用量降低约 70%，中位首 token 时间缩短约 20%。早期尝试仅重写解析代码仅降低 8%-10% CPU 使用率，因 Python/Rust 间频繁交叉调用导致复杂性，最终决定全量迁移。
-- **验证策略与差异定位：** 由于 Claude 的非确定性，团队采用 Checkpointing 和 Fingerprint 技术，通过比较模型调用前后各阶段状态来定位差异。初期 Rust API 通过约 98% 测试，但生产流量中仅约 1/4 输入与 Python 版本匹配，主要差异源于 JSON 工具调用中特定字符（如 emoji）的转义处理不同。
-- **自动化验证循环：** 团队建立双循环验证体系：快速内部循环（云沙箱本地检查，耗时 &amp;lt;1 秒）和慢速外部循环（生产环境验证）。通过每 10-30 分钟运行脚本分组差异记录，仅在新类型出现时通知协调 Claude 代理，实现高效迭代。
-- **人机协作演变：** 2024 年曾有工程师反对重写，但至 2026 年 5 月，Claude 已编写 80% 以上合并代码。工程师角色从直接编码转向边缘判断，例如拒绝无法解决服务调用问题的临时方案，并批准代理提出的规则写入 CLAUDE.md。
-- **代理处理审查流程：** 六月，一个代理处理了约 60 条审查评论，将重复问题分组并提出规则，经工程师编辑批准后纳入 CLAUDE.md。这一过程体现了从指导 Claude 到 Claude 自我指导的工作模式转变，最终由人类负责关键决策。</description><guid isPermaLink="false">urn:newsapp:5087a667afaf7118c03e5dc115f99f3ad771653f8b650086ad5f021cdd73cda3</guid><pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate></item><item><title>Microplastics in Household Dust</title><link>https://idw-online.de/en/news881452</link><description>### 概览
-
-- **主题：** 荷兰-德国团队研究揭示家庭灰尘中微塑料的组成、沉降量及潜在健康风险。
-- **核心内容：** 对乌得勒支105户家庭的208个灰尘样本分析显示，PET在99.5%的样本中占主导地位，室内微塑料平均沉降量为每平方米每天35微克。研究发现频繁吸尘反而导致聚碳酸酯（PC）浓度增加，且窗帘与高塑料颗粒水平相关。
-- **关键启示：** 鉴于人类每天约90%的时间在室内暴露，且呼吸量巨大，室内微塑料吸入风险显著；随着全球塑料使用量预计激增，该研究对评估长期健康影响至关重要。
-
-### 深度要点
-
-- **研究设计与样本分析：** 由Amanda Durkin和Scholz-Böttcher领导的研究招募了105名18至45岁的女性志愿者，在四周内使用直径12厘米的培养皿收集灰尘，并采用热解-气相色谱-质谱联用（pyrolysis-GC-MS）技术进行分析，成果发表于《Journal of Hazardous Materials Advances》。
-- **微塑料组成与沉降量：** PET是室内灰尘中最主要的微塑料类型，存在于99.5%的样本中；平均沉降量测定为每平方米每天35微克，量化了室内环境的微塑料负荷。
-- **清洁习惯的意外影响：** 研究指出频繁吸尘并未减少所有微塑料，反而导致灰尘中聚碳酸酯（PC）浓度增加，这可能暗示清洁过程导致微塑料破碎或重新分布，而非彻底清除。
-- **室内环境关联因素：** 窗帘的存在与较高的塑料颗粒水平显著相关，提示纺织品可能是室内微塑料的重要来源或滞留介质。
-- **暴露风险量化：** 尽管单次沉降量看似微小，但人类每天呼吸超过10,000升空气，且约90%的时间处于室内环境，这使得吸入途径成为微塑料暴露的主要风险渠道。
-- **后续验证与宏观背景：** 研究团队计划测试40份去活性血液样本，以验证灰尘中的塑料类型是否进入人体血液；结合预测全球塑料使用量到2060年将是2019年三倍的趋势，该研究凸显了监测室内微塑料暴露的紧迫性。</description><guid isPermaLink="false">urn:newsapp:280d7b0e8aa6411985d3a8cc25dde85f0d5dde2457e01c1ce385aaf8ce5b130c</guid><pubDate>Sun, 29 Nov 2026 17:48:42 GMT</pubDate></item></channel></rss>
+<rss version="2.0"><channel><title>Newsapp 新闻简报</title><link>https://dylank2k.github.io/rss-feed/</link><description>新闻摘要与原文链接</description><language>zh-CN</language><atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://dylank2k.github.io/rss-feed/feed.xml" rel="self" type="application/rss+xml"/><item><title>Migrating our Messages API to Rust</title><link>https://www.anthropic.com/research/migrating-api-to-rust</link><description>&lt;div&gt;&lt;h3&gt;概览&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;主题：&lt;/strong&gt; Anthropic 将 Messages API 从 Python 迁移至 Rust 的技术实践与工程挑战。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;核心内容：&lt;/strong&gt; 该 API 流量在 2024 年初至 2026 年秋季增长约 1,800 倍。迁移后，每请求 CPU 使用量减少约 70%，首个 token 的中位时间缩短约 20%。团队利用 Claude 编写了合并代码的 80% 以上，并通过构建本地沙箱与影子生产流量的验证循环解决迁移中的复杂性问题。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;关键启示：&lt;/strong&gt; 在大规模 API 迁移中，结合自动化代理（Claude）与人类关键判断的混合验证体系，能有效处理非确定性模型带来的差异，实现性能显著提升。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;深度要点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;性能提升与背景：&lt;/strong&gt; 迁移旨在应对流量激增（1,800 倍增长）。Rust 实现使每请求 CPU 使用量降低约 70%，中位首 token 时间缩短约 20%。早期尝试仅重写解析代码仅降低 8%-10% CPU 使用率，因 Python/Rust 间频繁交叉调用导致复杂性，最终决定全量迁移。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;验证策略与差异定位：&lt;/strong&gt; 由于 Claude 的非确定性，团队采用 Checkpointing 和 Fingerprint 技术，通过比较模型调用前后各阶段状态来定位差异。初期 Rust API 通过约 98% 测试，但生产流量中仅约 1/4 输入与 Python 版本匹配，主要差异源于 JSON 工具调用中特定字符（如 emoji）的转义处理不同。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;自动化验证循环：&lt;/strong&gt; 团队建立双循环验证体系：快速内部循环（云沙箱本地检查，耗时 &amp;lt;1 秒）和慢速外部循环（生产环境验证）。通过每 10-30 分钟运行脚本分组差异记录，仅在新类型出现时通知协调 Claude 代理，实现高效迭代。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;人机协作演变：&lt;/strong&gt; 2024 年曾有工程师反对重写，但至 2026 年 5 月，Claude 已编写 80% 以上合并代码。工程师角色从直接编码转向边缘判断，例如拒绝无法解决服务调用问题的临时方案，并批准代理提出的规则写入 CLAUDE.md。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;代理处理审查流程：&lt;/strong&gt; 六月，一个代理处理了约 60 条审查评论，将重复问题分组并提出规则，经工程师编辑批准后纳入 CLAUDE.md。这一过程体现了从指导 Claude 到 Claude 自我指导的工作模式转变，最终由人类负责关键决策。&lt;/li&gt;
+&lt;/ul&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:5087a667afaf7118c03e5dc115f99f3ad771653f8b650086ad5f021cdd73cda3</guid><pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate></item><item><title>Microplastics in Household Dust</title><link>https://idw-online.de/en/news881452</link><description>&lt;div&gt;&lt;h3&gt;概览&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;主题：&lt;/strong&gt; 荷兰-德国团队研究揭示家庭灰尘中微塑料的组成、沉降量及潜在健康风险。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;核心内容：&lt;/strong&gt; 对乌得勒支105户家庭的208个灰尘样本分析显示，PET在99.5%的样本中占主导地位，室内微塑料平均沉降量为每平方米每天35微克。研究发现频繁吸尘反而导致聚碳酸酯（PC）浓度增加，且窗帘与高塑料颗粒水平相关。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;关键启示：&lt;/strong&gt; 鉴于人类每天约90%的时间在室内暴露，且呼吸量巨大，室内微塑料吸入风险显著；随着全球塑料使用量预计激增，该研究对评估长期健康影响至关重要。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;深度要点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;研究设计与样本分析：&lt;/strong&gt; 由Amanda Durkin和Scholz-Böttcher领导的研究招募了105名18至45岁的女性志愿者，在四周内使用直径12厘米的培养皿收集灰尘，并采用热解-气相色谱-质谱联用（pyrolysis-GC-MS）技术进行分析，成果发表于《Journal of Hazardous Materials Advances》。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;微塑料组成与沉降量：&lt;/strong&gt; PET是室内灰尘中最主要的微塑料类型，存在于99.5%的样本中；平均沉降量测定为每平方米每天35微克，量化了室内环境的微塑料负荷。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;清洁习惯的意外影响：&lt;/strong&gt; 研究指出频繁吸尘并未减少所有微塑料，反而导致灰尘中聚碳酸酯（PC）浓度增加，这可能暗示清洁过程导致微塑料破碎或重新分布，而非彻底清除。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;室内环境关联因素：&lt;/strong&gt; 窗帘的存在与较高的塑料颗粒水平显著相关，提示纺织品可能是室内微塑料的重要来源或滞留介质。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;暴露风险量化：&lt;/strong&gt; 尽管单次沉降量看似微小，但人类每天呼吸超过10,000升空气，且约90%的时间处于室内环境，这使得吸入途径成为微塑料暴露的主要风险渠道。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;后续验证与宏观背景：&lt;/strong&gt; 研究团队计划测试40份去活性血液样本，以验证灰尘中的塑料类型是否进入人体血液；结合预测全球塑料使用量到2060年将是2019年三倍的趋势，该研究凸显了监测室内微塑料暴露的紧迫性。&lt;/li&gt;
+&lt;/ul&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:280d7b0e8aa6411985d3a8cc25dde85f0d5dde2457e01c1ce385aaf8ce5b130c</guid><pubDate>Sun, 29 Nov 2026 17:48:42 GMT</pubDate></item></channel></rss>
