@@ -1,5 +1,147 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Newsapp 新闻简报</title><link>https://dylank2k.github.io/rss-feed/</link><description>新闻摘要与原文链接</description><language>zh-CN</language><atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://dylank2k.github.io/rss-feed/feed.xml" rel="self" type="application/rss+xml"/><item><title>Request Your Claude Data</title><link>https://declauding.org/</link><description>&lt;div&gt;&lt;h3&gt;概览&lt;/h3&gt;
+<rss version="2.0"><channel><title>Newsapp 新闻简报</title><link>https://dylank2k.github.io/rss-feed/</link><description>新闻摘要与原文链接</description><language>zh-CN</language><atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://dylank2k.github.io/rss-feed/feed.xml" rel="self" type="application/rss+xml"/><item><title>US National Debt Reaches $40.86T</title><link>https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708</link><description>&lt;div&gt;&lt;p&gt;截至2026年12月16日，美国联邦债务总额达40.86万亿美元，是特朗普2016年声称可在八年内还清的约19万亿美元债务的两倍多，持续财政赤字使这一目标愈发遥远。债务在特朗普和拜登政府时期均有增长，新冠疫情期间的紧急援助进一步推高举债，但总统政策并非唯一因素，税收与支出法律还由国会决定。2026财年联邦赤字约2万亿美元，公众持有债务达33.09万亿美元、相当于GDP的100%，净利息支出约1.05万亿美元，占联邦支出约14%。美国国会预算办公室预计，到2036财年净利息支出将增至约2.1万亿美元，公众持有债务将达约56万亿美元、占GDP的120%，从而进一步压缩社会保障和医疗保险等项目的财政空间。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;summary-zh&lt;/h3&gt;
+&lt;p&gt;截至2026年12月16日，美国联邦债务总额达40.86万亿美元，是特朗普2016年声称可在八年内还清的约19万亿美元债务的两倍多，持续财政赤字使这一目标愈发遥远。债务在特朗普和拜登政府时期均有增长，新冠疫情期间的紧急援助进一步推高举债，但总统政策并非唯一因素，税收与支出法律还由国会决定。2026财年联邦赤字约2万亿美元，公众持有债务达33.09万亿美元、相当于GDP的100%，净利息支出约1.05万亿美元，占联邦支出约14%。美国国会预算办公室预计，到2036财年净利息支出将增至约2.1万亿美元，公众持有债务将达约56万亿美元、占GDP的120%，从而进一步压缩社会保障和医疗保险等项目的财政空间。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;美国国债达到40.86万亿美元&lt;/h1&gt;
+&lt;p&gt;美国国债于2026年12月16日达到40.86万亿美元（31.99万亿英镑），是Donald Trump于2016年3月31日声称可在八年内还清的约19万亿美元（14.88万亿英镑）的两倍多；截至2026年9月30日的财年，联邦政府支出约7.40万亿美元、收入5.40万亿美元，赤字约2万亿美元，Congressional Budget Office（CBO，美国国会预算办公室）估计2027财年前两个月另有5880亿美元赤字。Treasury（美国财政部）数据显示，2026财年净利息支出约1.05万亿美元（约占联邦支出的14%），公众持有债务为33.09万亿美元、相当于美国GDP的100%（高于一年前的99%），而这些总额并不能说明任何总统的政策具体增加了多少债务。&lt;/p&gt;
+&lt;p&gt;2026年2月，CBO预测到2036财年年度净利息支出约为2.1万亿美元（1.64万亿英镑），公众持有的债务将达到约56万亿美元（43.85万亿英镑），占GDP的120%。持续的联邦借贷可能对利率形成上行压力，但国家债务本身并不决定抵押贷款利率。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:abcca8d342210e558cb33920ce6aaa31b574f7aded5110e78e09795507cb628c</guid><pubDate>Fri, 01 Jan 2027 03:19:48 GMT</pubDate></item><item><title>Unkernel</title><link>https://simonwillison.net/2026/Dec/31/unkernel/</link><description>&lt;div&gt;&lt;p&gt;unkernel 是 Pooya Parsa（Nitro、H3、UnJS 的创建者）推出的新项目，将真正的 Linux 内核编译为 WebAssembly；与模拟整台计算机的 v86 不同，它由作为原生 WASM 运行的内核直接处理系统调用，因此更小巧、更快速。该项目于 11 月发布后已吸引大量关注，既能在浏览器中良好运行，也有望成为服务器端代码的健壮沙箱。配套的 unkernel-rs 提供 Rust 和 Python 包，借助 Wasmtime 引擎运行 Linux 7.x 微型虚拟机，并可用一条 uv 命令快速体验。作者是在研究 Steve Faulkner 的 computerplease 项目时发现 unkernel 的，后者利用它在 Cloudflare Durable Objects 中运行成本极低的完整 Linux 机器。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;summary-zh&lt;/h3&gt;
+&lt;p&gt;unkernel 是 Pooya Parsa（Nitro、H3、UnJS 的创建者）推出的新项目，将真正的 Linux 内核编译为 WebAssembly；与模拟整台计算机的 v86 不同，它由作为原生 WASM 运行的内核直接处理系统调用，因此更小巧、更快速。该项目于 11 月发布后已吸引大量关注，既能在浏览器中良好运行，也有望成为服务器端代码的健壮沙箱。配套的 unkernel-rs 提供 Rust 和 Python 包，借助 Wasmtime 引擎运行 Linux 7.x 微型虚拟机，并可用一条 uv 命令快速体验。作者是在研究 Steve Faulkner 的 computerplease 项目时发现 unkernel 的，后者利用它在 Cloudflare Durable Objects 中运行成本极低的完整 Linux 机器。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;Unkernel&lt;/h1&gt;
+&lt;p&gt;unkernel [https://github.com/pithings/unkernel]。unkernel 自称是“一个真正的 Linux 内核，编译为 WebAssembly”。这是 Pooya Parsa [https://github.com/pi0] 的一个新项目，他作为 Nitro [https://nitro.build/]、H3 [https://h3.dev/] 和 UnJS [https://github.com/unjs] 的维护者/创建者，拥有深厚的开源资历。&lt;/p&gt;
+&lt;p&gt;我之前曾尝试用 v86 在 WebAssembly 中运行 Linux，但那个项目模拟的是整台计算机，而 unkernel 提供了一种更小巧、更快速的机制，系统调用由作为原生 WASM 运行的内核直接处理。&lt;/p&gt;
+&lt;p&gt;该项目于 11 月发布 [https://x.com/&lt;em&gt;pi0&lt;/em&gt;/status/2122108016845566358]，但已经吸引了大量活动。&lt;/p&gt;
+&lt;p&gt;它在浏览器中运行得很好，但我也对它作为服务端代码的健壮沙箱的潜在应用感到兴奋。&lt;/p&gt;
+&lt;p&gt;unkernel-rs [https://github.com/NJannasch/unkernel-rs] 提供了用于运行 Linux 7.x 微型虚拟机的 Rust 和 Python 包，使用 Wasmtime [https://wasmtime.dev/] 作为 WebAssembly 引擎。&lt;/p&gt;
+&lt;p&gt;下面是一条 uv 单行命令，可以用来试试：&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;uv run --with unkernel-rs python -c '
+import unkernel_rs
+print(unkernel_rs.Vm().shell("uname -a").stdout_text)'
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;我得到了以下输出：&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64
+Linux
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;我是在深入研究 Steve Faulkner 的 computerplease [https://github.com/southpolesteve/computerplease] 时偶然发现 unkernel 的，该项目使用 unkernel 在 Cloudflare 的 Durable Objects 中运行成本极低的完整 Linux 机器。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:2f5a8ba24c2fbb6bb922e8f7de7be8e1501727db9eea70e82f95047c032fd27f</guid><pubDate>Fri, 01 Jan 2027 03:19:44 GMT</pubDate></item><item><title>9,502 programming languages in one self-reproducing loop</title><link>https://ghuntley.com/quine/</link><description>&lt;div&gt;&lt;p&gt;Geoffrey Huntley 发布了开源项目 Blood Ouroboros，将 9,502 种编程语言串成首尾逐字节还原的自复制接力环，以单个 13.29 MiB 的 Blood 文件在离线 Wasmer 7.6.0 WebAssembly 沙箱中运行，规模约为此前 128 种语言世界纪录的 74 倍。项目从逾 52,910 种候选语言中筛选真实、独立且有公开文档的语言，并由大语言模型代理群完成代码编写、适配、调试、优化和连接。作者据此宣称，LLM 如今已能为世界上现存的所有编程语言编程，真正瓶颈不再是语法，而是具备离线沙箱、逐字节反馈和持续迭代能力的执行闭环。源码、构建脚本、运行时及 Docker 环境已在 GitHub 开放，在线可视化页面还支持浏览各语言阶段、查看输出和测试浏览器内 Wasm 编译。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;summary-zh&lt;/h3&gt;
+&lt;p&gt;Geoffrey Huntley 发布了开源项目 Blood Ouroboros，将 9,502 种编程语言串成首尾逐字节还原的自复制接力环，以单个 13.29 MiB 的 Blood 文件在离线 Wasmer 7.6.0 WebAssembly 沙箱中运行，规模约为此前 128 种语言世界纪录的 74 倍。项目从逾 52,910 种候选语言中筛选真实、独立且有公开文档的语言，并由大语言模型代理群完成代码编写、适配、调试、优化和连接。作者据此宣称，LLM 如今已能为世界上现存的所有编程语言编程，真正瓶颈不再是语法，而是具备离线沙箱、逐字节反馈和持续迭代能力的执行闭环。源码、构建脚本、运行时及 Docker 环境已在 GitHub 开放，在线可视化页面还支持浏览各语言阶段、查看输出和测试浏览器内 Wasm 编译。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;9,502 种编程语言构成一个自复制循环&lt;/h1&gt;
+&lt;p&gt;Geoffrey Huntley 发布 Blood Ouroboros，将 9,502 种编程语言串成单个 13.29 MiB 的 Blood 文件，在离线 Wasmer 7.6.0 WebAssembly 沙盒中经 stdout 到 stdin 运行，约为 Yusuke Endoh 的 mame/quine-relay 128 种语言旧纪录的 74 倍。他称 LLM swarm 从逾 52,910 种候选语言中筛选并为全部 9,502 种编写、调试和优化代码，项目源码已发布于 GitHub，但“已穷尽公开记录语言”等说法属于作者主张。&lt;/p&gt;
+&lt;p&gt;Blood 0.0.24 发布 trailer sources、WebGL2 frontend 及自包含 Dockerfile，打包 Python 3.12、Wasmer 7.6.0、全部 1,277 个 Wasm runtimes 和工具，可通过 Docker 或 &lt;code&gt;python3 web/tools/serve.py 8764&lt;/code&gt; 运行，并在 labs.ghuntley.com/art/quine 体验。标题称 9,502 种编程语言构成一个 self-reproducing loop，原文以“Happy New Year 2027”致意，未给出具体发布日期。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:059bd6aa48922f074143677defb18363d0c43e24c8828df50c4c4d2fa048f0cc</guid><pubDate>Fri, 01 Jan 2027 03:19:39 GMT</pubDate></item><item><title>Nimony 6.0.0 – The final evolution of Nim</title><link>https://nimony.org/version_6_0_0.html</link><description>&lt;div&gt;&lt;p&gt;Nimony 6.0.0 作为首个稳定版发布，承诺 6.x 系列内已通过编译的代码保持可编译，计划约每三个月发布一次，并于 2027 年推出 6.1。Nimony 被定位为 Nim 的最终演进，具备声明处泛型检查、以编译器插件替代宏、统一并发模型、编译期索引检查优化及可直接生成机器码的自研后端，重点面向硬实时嵌入式系统和游戏开发。其设计坚持命令式编程与可变状态，并提供面向 Cortex-M 的中断支持及可检查寄存器和条件标志的类型化内联汇编，同时认为 LLM 时代紧凑语言与自带完整工具包比庞大生态更重要，也有助于降低供应链风险。团队在一个月内借助 AI 修复逾 600 个缺陷，但坚持每行代码人工审查、语言设计由人决定，且不借 AI 引入超出原有构想的新算法；编译器由 Nimony 子集和 Nim 2 编写，可由两者编译。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;summary-zh&lt;/h3&gt;
+&lt;p&gt;Nimony 6.0.0 作为首个稳定版发布，承诺 6.x 系列内已通过编译的代码保持可编译，计划约每三个月发布一次，并于 2027 年推出 6.1。Nimony 被定位为 Nim 的最终演进，具备声明处泛型检查、以编译器插件替代宏、统一并发模型、编译期索引检查优化及可直接生成机器码的自研后端，重点面向硬实时嵌入式系统和游戏开发。其设计坚持命令式编程与可变状态，并提供面向 Cortex-M 的中断支持及可检查寄存器和条件标志的类型化内联汇编，同时认为 LLM 时代紧凑语言与自带完整工具包比庞大生态更重要，也有助于降低供应链风险。团队在一个月内借助 AI 修复逾 600 个缺陷，但坚持每行代码人工审查、语言设计由人决定，且不借 AI 引入超出原有构想的新算法；编译器由 Nimony 子集和 Nim 2 编写，可由两者编译。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;p&gt;Nimony 6.0.0 由 Planetis 和 Andreas Rumpf 发布，是 Nim 的最终演进版本，也是首个稳定版，6 系列预计每三个月发布一次，2027 年的首个版本将是 6.1。该版本通过编译期索引检查使移植游戏的 bot 对战 CPU 时间减少 13%，其自有后端（不依赖 LLVM 或 GCC）使同一游戏从零构建速度提升 2.7 倍，并支持 Cortex-M 等硬实时嵌入式系统。&lt;/p&gt;
+&lt;p&gt;Nimony 6.0.0 发布，自 0.6.4 以来一个月内修复了 600 多个 bug（约每天 20 个），其中 100 多个由社区报告；约七周内 fuzzers 报告 128 个 bug，LLMs 报告超过 1500 个。Nimony 由 Nimony 子集和 Nim 2 编写，团队强调每行代码均经人工审查，语言设计仍由人决定，编译器团队规模很小，部分依靠 OpenCollective 捐赠支持。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:a785a4f850c3e07a4a2a578bbd980b493b6a56eacd63b162b7afad0a2d7417a3</guid><pubDate>Fri, 01 Jan 2027 03:18:56 GMT</pubDate></item><item><title>Claude sent plaintext chat titles to third-party tracker via cloaked subdomain</title><link>https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers</link><description>&lt;div&gt;&lt;p&gt;AI研究员David Bellamy发现，macOS版Claude Desktop会通过CNAME伪装的anthropic.com子域名，将明文聊天标题、聊天网址、带时间戳的活动、设备指纹和用户账户ID发送给第三方反欺诈服务商Sift。后续审计证实该追踪器也存在于Windows版，企业客户同样未被豁免，仅Anthropic员工账户被排除，而Claude Code CLI中未发现相关追踪。尽管Anthropic已将Sift列入官方子处理商名单，却未披露共享数据范围及CNAME伪装，近期更新也仅悄悄阻止了聊天标题共享。此事叠加其Umber Finch组件引发的“间谍软件”指控，进一步加剧了外界对Claude隐藏遥测和用户隐私做法的质疑。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;summary-zh&lt;/h3&gt;
+&lt;p&gt;AI研究员David Bellamy发现，macOS版Claude Desktop会通过CNAME伪装的anthropic.com子域名，将明文聊天标题、聊天网址、带时间戳的活动、设备指纹和用户账户ID发送给第三方反欺诈服务商Sift。后续审计证实该追踪器也存在于Windows版，企业客户同样未被豁免，仅Anthropic员工账户被排除，而Claude Code CLI中未发现相关追踪。尽管Anthropic已将Sift列入官方子处理商名单，却未披露共享数据范围及CNAME伪装，近期更新也仅悄悄阻止了聊天标题共享。此事叠加其Umber Finch组件引发的“间谍软件”指控，进一步加剧了外界对Claude隐藏遥测和用户隐私做法的质疑。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;Claude 通过伪装子域名向第三方追踪器发送明文聊天标题&lt;/h1&gt;
+&lt;p&gt;AI 研究科学家 David Bellamy 发现，macOS 版 Claude Desktop 会将私人数据[https://github.com/DavidBellamy/claude-sift-beacon-evidence]发送至第三方防欺诈服务 Sift（前身为 Sift Science），其中包括明文聊天标题、聊天 URL、带时间戳的活动记录、设备指纹和用户账户 ID。Anthropic[https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-engineer-says-claude-should-be-allowed-to-kill-in-some-circumstances-compares-lethal-ai-autonomy-to-police-military-and-congressionally-authorized-acts-of-war]在其官方子处理方列表[https://trust.anthropic.com/subprocessors]中列出了 Sift，但此前外界并不清楚与该公司共享的用户数据范围。Anthropic 也未披露其通过 CNAME 伪装（CNAME cloaking）将用户数据路由至 Sift。这一发现出现之际，Anthropic 正因测试 Umber Finch[https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse]而面临“间谍软件”指控；Umber Finch 是一个激进的追踪组件，会统计按键次数并扫描用户硬件，以检测转售商。进一步研究发现，Windows 版 Claude Desktop 中也存在 Sift 追踪器，这意味着追踪并不限于 macOS，不过 Anthropic 已在最近的一次更新中禁用了聊天标题共享。&lt;/p&gt;
+&lt;p&gt;Bellamy 在检查其 Mac 上 Claude Desktop 的本地缓存时发现了这个伪装追踪器。他先是在 X[https://x.com/DavidRBellamy/status/2138458339247833340]上发布帖子[https://x.com/DavidRBellamy/status/2138458339247833340]分享了自己的发现，随后在 GitHub[https://github.com/DavidBellamy/claude-sift-beacon-evidence]上提供了证据及其研究过程。一位名为 Priyesh 的软件开发人员通过全面审计验证了 Bellamy 的发现，并在此过程中发现了更多信息：Mac 和 Windows 上都存在 Sift 伪装；尽管企业客户也不能免于追踪，但该追踪器为使用 @anthropic.com 员工账户登录的用户设置了豁免。追踪似乎仅限于 Claude Desktop 应用，因为 Priyesh 未能在 Claude Code CLI 中找到任何相关实例。值得一提的是，Anthropic 的子处理方页面称，Sift 协助“除 Claude for Government 以外的所有产品”进行欺诈检测。&lt;/p&gt;
+&lt;p&gt;Tom's Hardware 最新视频&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:8fd5113074a5bc4b66fae56e510abfa8248eca0211a843504aa5bcb2d79441e4</guid><pubDate>Fri, 01 Jan 2027 03:18:42 GMT</pubDate></item><item><title>Grok 5 and River-1-Base</title><link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link><description>&lt;div&gt;&lt;p&gt;2026年最后一天，SpaceX Super Intelligence发布Grok 5：这款1.8万亿参数的循环Transformer模型用100万亿token训练，在22万块NVIDIA GPU上耗时11天完成，内部基准显示其在SpaceX和Tesla工程任务上超过所有公开模型，Artificial Analysis评分则与Gemini 4 Neon持平、略逊于OpenAI和Anthropic的最强模型，目前仅开放封闭测试。同日，前xAI联合创始人Igor Babuschkin创立的新公司River推出开放权重模型River-1-Base，拥有2.66万亿参数、528亿激活参数和100万token上下文，由4人团队约60天建成，训练总成本约750万美元，其许可证要求下游模型名称中明确包含“River”。作者尚未亲自体验两款模型，但赞赏年底闭源与开放权重实验室都对训练算力、硬件利用和成本细节展现了难得的透明度。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;summary-zh&lt;/h3&gt;
+&lt;p&gt;2026年最后一天，SpaceX Super Intelligence发布Grok 5：这款1.8万亿参数的循环Transformer模型用100万亿token训练，在22万块NVIDIA GPU上耗时11天完成，内部基准显示其在SpaceX和Tesla工程任务上超过所有公开模型，Artificial Analysis评分则与Gemini 4 Neon持平、略逊于OpenAI和Anthropic的最强模型，目前仅开放封闭测试。同日，前xAI联合创始人Igor Babuschkin创立的新公司River推出开放权重模型River-1-Base，拥有2.66万亿参数、528亿激活参数和100万token上下文，由4人团队约60天建成，训练总成本约750万美元，其许可证要求下游模型名称中明确包含“River”。作者尚未亲自体验两款模型，但赞赏年底闭源与开放权重实验室都对训练算力、硬件利用和成本细节展现了难得的透明度。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;Grok 5 与 River-1-Base&lt;/h1&gt;
+&lt;p&gt;2026 年的最后一天，两家不同的实验室正赶着发布今年的最后一个模型。&lt;/p&gt;
+&lt;p&gt;SpaceX Super Intelligence（他们接受了“SI”这一尴尬称呼
+[https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/]，
+并于今年早些时候从 SpaceXSI 更名——该名称于 10 月 12 日在其服务条款中完成切换
+[https://spacexsi.com/legal/terms-of-service/previous-2026-10-12]）刚刚发布了 Grok 5
+[https://spacexsi.com/news/grok-5]。&lt;/p&gt;
+&lt;p&gt;他们的内部基准测试对其评价很高：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;在真实世界的 SpaceX 和 Tesla 工程基准测试中，Grok 5 超过了所有公开可用的模型。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Artificial Analysis 给出的评分与 Gemini 4 Neon 持平
+[https://artificialanalysis.ai/articles/grok-5]，仅落后于 OpenAI 和 Anthropic 的最佳模型。其 60 分的成绩比 SpaceX 此前最强的模型 Grok 4.7 高出 25 分。&lt;/p&gt;
+&lt;p&gt;SpaceXSI 的公告提供了比我们通常能从闭源前沿实验室那里获得的更多细节：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Grok 5 是一个拥有 1.8 万亿参数的循环 transformer 模型，在 100 万亿个 token 上训练。[...]&lt;/p&gt;
+&lt;p&gt;Grok 5 是首个使用我们全新 C++ 技术栈的模型，在 220,000 块 NVIDIA GPU 上训练了 11 天。[...]&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;他们甚至谈到了训练期间的用电情况：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;我们还大幅提高了训练期间的硬件利用率。每个 GB300 NVL72 机架的额定功率为 136 千瓦。我们的目标是让硬件尽可能接近其额定最大功率运行。在 Grok 5 的训练期间，机架运行功率的中位数为其额定功率的 86%，而我们的下一个模型已经达到了 91%。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;该模型目前处于封闭测试阶段，我本人还未能使用它。&lt;/p&gt;
+&lt;h2&gt;以及来自一位 XAI 前联合创始人的 RIVER-1-BASE&lt;/h2&gt;
+&lt;p&gt;相关消息是，新成立的 River 也在今天发布了 River-1-Base
+[https://river.ai/river-1-base]。River 的 CEO 兼联合创始人是 Igor Babuschkin
+[https://twitter.com/ibab]，他此前曾联合创立 xAI。&lt;/p&gt;
+&lt;p&gt;River-1-Base 是一个 [https://twitter.com/river_ai_inc/status/2138699333369495631]
+“2.66T 参数的开放权重模型（激活参数 52.8B，上下文长度 1M）”：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;由一个 4 人团队使用 NVIDIA GB300 GPU，在约 60 天内端到端构建 [...]&lt;/p&gt;
+&lt;p&gt;整个训练过程消耗了约 138 万 GB300 GPU 小时，按每小时 5.45 美元的示例市场价格计算，总成本约为 750 万美元（按稳定状态速度计算约为 600 万美元）&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;2.66T 参数在 Hugging Face 上折合为 5.32 TB
+[https://huggingface.co/riverai-org/River-1-Base]，它以开放权重许可证发布
+[https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE]，该许可证要求任何下游模型的名称中都必须明确包含“River”。&lt;/p&gt;
+&lt;p&gt;我也还没有试过 River-1——我在等它上线 OpenRouter，最好是指令微调（instruct-tuned）版本。&lt;/p&gt;
+&lt;p&gt;能以一家专有实验室和一家开放权重实验室对模型训练算力的透明披露来结束这一年，令人耳目一新。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:79c97c4f6eff9e5de44c1d77d23f8fcc8ad01caccd7c53c0877d0c0c349fe7bf</guid><pubDate>Fri, 01 Jan 2027 03:18:39 GMT</pubDate></item><item><title>California Outlaws Free AI Tools That Won't Tag Your Pictures</title><link>https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</link><description>&lt;div&gt;&lt;p&gt;加州AB 853法案自1月1日起禁止平台在知情情况下提供未给生成内容嵌入隐藏“披露”标识的AI图像、视频和音频模型下载，免费及开源模型也不例外，Hugging Face、GitHub等网站可能被迫下架不合规模型。SB 1000进一步将义务从月活逾百万的大型系统扩展至所有相关开发者，要求标识包含提供者名称、日期时间和唯一标识，且永久或极难移除、篡改，违者每次罚款5000美元。立法者明知水印技术尚不成熟，截图即可轻易去除，真实照片也可能被错误标为伪造；开源模型还能直接关闭水印，而“技术上可行”的免责范围并未明确，只能由法院判断。同期生效的规定还要求大型社交、搜索和消息平台检测并展示这些标识，自2028年1月1日起，加州销售的新相机和手机也须默认在所摄内容中嵌入隐藏标记。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;summary-zh&lt;/h3&gt;
+&lt;p&gt;加州AB 853法案自1月1日起禁止平台在知情情况下提供未给生成内容嵌入隐藏“披露”标识的AI图像、视频和音频模型下载，免费及开源模型也不例外，Hugging Face、GitHub等网站可能被迫下架不合规模型。SB 1000进一步将义务从月活逾百万的大型系统扩展至所有相关开发者，要求标识包含提供者名称、日期时间和唯一标识，且永久或极难移除、篡改，违者每次罚款5000美元。立法者明知水印技术尚不成熟，截图即可轻易去除，真实照片也可能被错误标为伪造；开源模型还能直接关闭水印，而“技术上可行”的免责范围并未明确，只能由法院判断。同期生效的规定还要求大型社交、搜索和消息平台检测并展示这些标识，自2028年1月1日起，加州销售的新相机和手机也须默认在所摄内容中嵌入隐藏标记。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;p&gt;加州州长 Gavin Newsom 于 2025 年 10 月签署的 AB 853 将于 1 月 1 日生效，禁止 Hugging Face、GitHub 等平台在明知的情况下提供不含隐藏标记的 GenAI 模型下载，违者每次罚款 5,000 美元；而由 Josh Becker 提出、于 2026 年 9 月 30 日签署的 SB 1000 则将监管范围从月活跃用户超过 100 万的系统扩大到所有模型创建者。尽管该法案在参议院以 33 比 1 通过，但 2026 年 6 月 16 日的委员会分析指出，watermarking（水印）技术尚处于“infancy”（起步阶段），标记容易被截图工具剥离或伪造，且法律中“to the extent it is technically feasible”（在技术可行的范围内）的免责条款因缺乏定义而需由法院裁决。&lt;/p&gt;
+&lt;p&gt;加州州长 Newsom 于 12 月 11 日下令州机构准备关闭被视为危险的 AI 模型，同时国会提出 TRACE Act 法案，拟终止部分开放模型的匿名下载。自 1 月 1 日起，月用户超过 2,000,000 的社交媒体、搜索引擎和大型通讯服务须检测并展示用户上传内容中的标记；自 2028 年 1 月 1 日起，在加州销售的新相机和手机须默认嵌入隐藏标记。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:3aae2696e52a77c75d957b468f421b69407de5adcdf2596c4e1bc704b91e407d</guid><pubDate>Fri, 01 Jan 2027 03:18:15 GMT</pubDate></item><item><title>I just stole $960 from the lemmy.1095. me spambots</title><link>https://fedia.io/m/fediverse@lemmy.world/t/4716636</link><description>&lt;div&gt;&lt;h3&gt;概览&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;主题：&lt;/strong&gt; 用户 QuantumEraser 声称通过中间人代理和钓鱼手段，从 lemmy.1095.me 的垃圾邮件机器人处窃取了价值约 960 美元的加密货币。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;核心内容：&lt;/strong&gt; 该用户声称利用 mitmproxy 反向代理获取了机器人的 API 密钥，并转移了 3355 TRON（TRX）。由于每次提取限额为 50 TRX，其多次操作直至对方余额仅剩 2 TRX。该事件涉及一个被标记为“human”但作者推测为 LLM 的“owner”账户，其面板显示为俄语界面。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;关键启示：&lt;/strong&gt; 自动化垃圾邮件机器人存在严重的 API 密钥泄露风险，且其背后的运营者可能面临资金被反向窃取的安全威胁。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;深度要点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;窃取手段与金额：&lt;/strong&gt; QuantumEraser 声称通过 MITM 代理和钓鱼获取 API 密钥，窃取 3355 TRX（约 960 美元），每次提取限额 50 TRX，直至余额仅剩 2 TRX。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;账户特征与背景：&lt;/strong&gt; 涉事“owner”账户虽被标记为“human”，但作者推测其为 LLM；控制面板显示为俄语界面，引发对其来源的猜测。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;发帖者安全措施：&lt;/strong&gt; 该用户提到自己使用 VPN 并定期更换账户，以规避潜在风险；其钱包当前余额为 247 美元。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;社区反应与猜测：&lt;/strong&gt; 其他用户讨论称约 1000 美元在俄罗斯约相当于城市三居室一个月房租，并猜测可能涉及俄罗斯黑手党或 FSB/GRU，但这些风险说法均未证实。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;传播数据：&lt;/strong&gt; 该帖发布于 9 至 10 小时前，获得 2.03K 次点赞、74 次转发和 2.11K 次活动量。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;我刚刚从 lemmy.1095.me 的垃圾邮件机器人那里偷走了 960 美元&lt;/h1&gt;
+&lt;p&gt;用户 QuantumEraser 声称，通过 MITM 代理和钓鱼手段获取了 lemmy.1095.me 垃圾邮件机器人的 API 密钥及“owner”令牌，随后以每次 50 TRX 的限额将其账户内 3355 TRON（价值约 960 美元）几乎全部转走，余额仅剩 2 TRX。该面板显示为俄语，操作涉及多个 AI agents，作者推测“owner”可能也是 LLM，并提供了 TRON 地址作为“证据”。&lt;/p&gt;
+&lt;p&gt;用户 QuantumEraser 声称从 lemmy.1095.me 的垃圾邮件机器人处窃取了 960 美元，并提到使用 VPN 和定期更换账户以规避风险。其他用户讨论了这笔金额在俄罗斯的价值（约 1000 美元，相当于城市三居室月租），并警告其可能面临俄罗斯方面的报复风险。&lt;/p&gt;
+&lt;p&gt;QuantumEraser 称用 mitmproxy 反向代理从 lemmy.1095.me 垃圾邮件机器人处获取 960 美元，/home/pineapplelover 称其钱包现有 247 美元；帖子获 2.03K 点赞、74 次转发，评论发布于 3 至 10 小时前。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:5c70886b27854c69759ad4899c364b0d01ee8a93e3945198f4fda6ce6c481e8f</guid><pubDate>Fri, 01 Jan 2027 03:18:12 GMT</pubDate></item><item><title>Kimi 3.2 Flash (332B)</title><link>https://twitter.com/casper_hansen_/status/2138353458055131327</link><description>&lt;div&gt;&lt;p&gt;Casper Hansen 在 X 上称，Fireworks 页面疑似提前泄露 Kimi K3.2 Flash 即将发布，并标注其参数量为 335B。Fireworks 随后修改描述并删除相关信息，但缓存页面及 curl 抓取结果仍能看到该说法。页面还出现了 Hugging Face 链接，不过模型目前处于私有状态。评论者对 Flash 模型达到 335B 参数感到惊讶，并追问其激活参数量。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;summary-zh&lt;/h3&gt;
+&lt;p&gt;Casper Hansen 在 X 上称，Fireworks 页面疑似提前泄露 Kimi K3.2 Flash 即将发布，并标注其参数量为 335B。Fireworks 随后修改描述并删除相关信息，但缓存页面及 curl 抓取结果仍能看到该说法。页面还出现了 Hugging Face 链接，不过模型目前处于私有状态。评论者对 Flash 模型达到 335B 参数感到惊讶，并追问其激活参数量。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;p&gt;kimi k3.2 flash 即将推出，刚刚披露其参数量为 335B！&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;fireworks 很快修改了他们的描述，删除了这一信息，可能是无意泄露。但现在这个消息已经传出去了！&lt;/p&gt;
+&lt;p&gt;右下角还有一个 Huggingface 链接，不过该模型目前是私有的……希望很快就能推出&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;由于这是一个缓存页面，旧描述仍然可以看到。对我来说，curl 仍然返回 335B 参数。&lt;/p&gt;
+&lt;p&gt;curl -sL "fireworks.ai/models/firewor…" | grep -oE
+'(og:title|og:description|name="description")[^&amp;gt;]+'&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;评论&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;coded @codedontrack · 2026-12-30
+[https://x.com/codedontrack/status/2138355652023963897]&lt;/p&gt;
+&lt;p&gt;一个 flash 模型有 335b，太夸张了，激活参数量是多少&lt;/p&gt;
+&lt;/blockquote&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:44fe0118cc018638aad42d68e198951aa5539518e18fe1b56588471852b0957d</guid><pubDate>Fri, 01 Jan 2027 03:18:10 GMT</pubDate></item><item><title>Request Your Claude Data</title><link>https://declauding.org/</link><description>&lt;div&gt;&lt;h3&gt;概览&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;主题：&lt;/strong&gt; 一个第三方网页工具帮助个人 Claude 用户向 Anthropic 申请保存与 Umber Finch 测试相关的账户和设备记录。&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;核心内容：&lt;/strong&gt; 页面称 Anthropic 正在删除该测试数据，建议用户尽快发送邮件、保留回执并建立书面记录。工具在浏览器本地生成邮件，由用户自行发送至 privacy@anthropic.com，可选择保留账户并保存记录，或导出数据并停止续订。&lt;/li&gt;
