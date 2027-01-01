@@ -1,5 +1,743 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Newsapp 新闻简报</title><link>https://dylank2k.github.io/rss-feed/</link><description>新闻摘要与原文链接</description><language>zh-CN</language><atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://dylank2k.github.io/rss-feed/feed.xml" rel="self" type="application/rss+xml"/><item><title>Fil-C Forks</title><link>https://fil-c.org/forks</link><description>&lt;div&gt;&lt;p&gt;Fil-C 官方分支页面汇总了其语言、运行时、编译器与生态的多种替代实现，并邀请开发者分享自己的分支。由 Mikael Brockman 维护的 Filnix 是面向 NixOS 的发行版，可选择用 Fil-C 构建软件包，并包含提供形式化验证内存安全的 Nanofil 编译器、FTLC、内存安全版 Nix、修改版 libpizlo 及多项运行时增强。Jonas Borchelt 的非官方 filc-patches 移植基于最新 LLVM/clang，还包含尚未合入 Fil-C 主线的修复。D. J. Bernstein 维护的 Filian 则面向 Debian 13 amd64，利用 Debian 多 ABI 支持新增 amd64filc0 ABI，并提供相关性能测试资料。&lt;/p&gt;
+<rss version="2.0"><channel><title>Newsapp 新闻简报</title><link>https://dylank2k.github.io/rss-feed/</link><description>新闻摘要与原文链接</description><language>zh-CN</language><atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://dylank2k.github.io/rss-feed/feed.xml" rel="self" type="application/rss+xml"/><item><title>Changing one word flips AI detector Pangram's verdict from 100% AI to human</title><link>https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/</link><description>&lt;div&gt;&lt;p&gt;测试显示，AI文本检测器Pangram会因极细微的修改给出截然相反的结论：将同一帖子中的两处“Claude”替换为“Chrome”，判定便从“100%由AI生成”变为“100%由人类撰写”，而换成“ChatGPT”、替换其他词语甚至删除逗号也可能改变结果。该测试源于Anthropic员工Addy Osmani的道歉帖被判为AI生成并遭到公开质疑，尽管他坚称帖子由本人撰写和审核。Pangram首席执行官Max Spero表示，将通过补充包含新兴AI术语的人类文本来改进检测器，但他此前也承认，Pangram对其自家团队而言仍是黑箱。文章认为，鉴于误判频繁且结论易受细枝末节影响，Pangram不应在学术或法律等高风险场景中被单独采信，至多只能作为其他判断方法的辅助。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;改动一个词，AI 检测器 Pangram 的判定就从“100% AI”变为“人类”&lt;/h1&gt;
+&lt;p&gt;X 账号“alice”测试发现，AI 文本检测器 Pangram 将 Anthropic 员工 Addy Osmani 的道歉帖判为 100% AI 生成，但仅将两处“Claude”替换为“Chrome”即改判为 100% 人类撰写，换成“ChatGPT”则再次判为 AI 生成，替换“fingerprinting”“developer”甚至删除逗号也能翻转结论。Pangram CEO Max Spero 回应称正改进、或可通过扩充含 AI 新术语的人类文本训练数据缓解，但他此前承认 Pangram 对自家团队也是黑箱，且原文认为这种可因一个逗号改变的判定在学术和法律场景中应几乎不具权重。&lt;/p&gt;
+&lt;p&gt;标题称，仅改动一个词即可让 AI 检测器 Pangram 的判定从“100% AI”转为“human”；所给正文仅为订阅与登录信息，未提供人物、日期或更多技术细节。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:c47afd3c98c6779b9461985530a5c98bf0cec402a25d36ff4af6cde27fc16374</guid><pubDate>Fri, 01 Jan 2027 09:16:20 GMT</pubDate></item><item><title>Keeping SSH keys off my laptop</title><link>https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/</link><description>&lt;div&gt;&lt;p&gt;在美国多家安全机构发布后量子密码学联合声明、要求加速淘汰 P-256 和 Ed25519 等算法后，作者发现自己的 SSH 密钥全部受影响，但认为把新的长期私钥以文件形式留在开发笔记本上，会比未来的量子威胁带来更现实的被窃取风险。为此他开发了开源的 Pocket Signer（SSH agent 与 iPhone 应用），将长期密钥保存在 iPhone 硬件中，每天经 Face ID 批准签发一次 12 小时短期 SSH 证书、之后全天本地免提示登录，并通过 tailcat/WireGuard 点对点连接和手机端直接解析待签名原始字节来防止被入侵的 Mac 欺骗，无需账号、中心中继或蓝牙。实测硬件使项目得以在 Secure Enclave 内实现 OpenSSH 10.7 的 ssh-mldsa87-p384 后量子混合签名和 P-384，代码大多由编码代理连夜编写，再以真实 OpenSSH 工具、对抗性审查和真机测试验证。该项目已在 GitHub 开源、TestFlight 待审并能用于作者日常登录，但仍需配置第二把独立密钥防止丢机后锁定，且受限于多数服务器尚未升级 OpenSSH 10.7、个人 GitHub/GitLab 不支持用户 CA 证书，以及 App Store 分发可能需要推送中继和订阅等问题。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;让 SSH 密钥离开我的笔记本电脑&lt;/h1&gt;
+&lt;p&gt;美国安全机构（NSA、CISA、NIST、ODNI、ONCD）昨晚发布联合声明，要求加速淘汰 P-256、Ed25519 等算法（P-384、P-521 除外），转向 ML-KEM 和 ML-DSA，并于 12 月 30 日将其列入加速淘汰清单；作者审计发现 MacBook 上所有 SSH 密钥均受影响，遂于昨晚设计、今晨安装了开源应用 Pocket Signer。该应用利用 iPhone Secure Enclave 和 Face ID 签名，默认签发 12 小时证书，避免长期私钥存于笔记本被窃取的风险，目前已在 GitHub 上线，TestFlight 正在 Apple 审核中。&lt;/p&gt;
+&lt;p&gt;文章对比了传统 SSH 公钥与短期 SSH 证书：前者需在每台服务器的 &lt;code&gt;~/.ssh/authorized_keys&lt;/code&gt; 中逐台增删密钥，后者类似“12 小时访客证”，服务器信任 Certificate Authority (CA) 公钥并检查证书是否过期。OpenSSH 无需 root 权限、企业身份服务器或特殊基础设施，只需在普通 &lt;code&gt;~/.ssh/authorized_keys&lt;/code&gt; 中加入一行 &lt;code&gt;cert-authority&lt;/code&gt; 配置（示例 principals 为 &lt;code&gt;"gavin"&lt;/code&gt;，密钥类型为 &lt;code&gt;ssh-mldsa87-p384&lt;/code&gt;）即可使用。&lt;/p&gt;
+&lt;p&gt;作者介绍 Pocket Signer：笔记本每天生成临时密钥，经 Face ID 批准获得 12 小时凭证，避免真实签名权限留在设备上；个人 GitHub/GitLab 不支持 SSH CA，因此仍需逐次手机批准。作者称此前花六周改进 allmyram，将根密钥经 Secretive 移入 Mac Secure Enclave，采用每日一次 Touch ID 认证 24 小时临时密钥，并于 12 月下旬把密钥集成到 macOS 菜单栏应用 Hoard，但指出 Secure Enclave 对每个密钥只能在“每次签名都提示”和“从不提示”之间选择。&lt;/p&gt;
+&lt;p&gt;作者用 YubiKey 5C NFC 和固件 4.3.1 的 YubiKey 4（属 2017 ROCA 影响范围，仅限椭圆曲线）将私钥移出 Mac，但 YubiKey PIV 的 6–8 位 PIN、三次锁定等体验不佳，日常多改用 Tailscale SSH；December 30 起 P-256 和 Ed25519 被列入 phase-out list。其 Pocket Signer 让 Mac 运行 &lt;code&gt;pocket-signer&lt;/code&gt; agent、经 tailcat/WireGuard 与 iPhone 通信（无需账号、中继或 BLE），由手机直接解析 &lt;code&gt;toSign&lt;/code&gt; 并隔离未验证提示、对高风险请求警示后再用 Face ID；ML-DSA-87 签名超过 4.6 KB，且 iOS 远程唤醒仍受 APNs 限制。&lt;/p&gt;
+&lt;p&gt;作者实测发现 Apple 的 Secure Enclave 已支持 NIST P-384，且 iOS 26/macOS 26 的 &lt;code&gt;CryptoKit.SecureEnclave&lt;/code&gt; 已提供 &lt;code&gt;SecureEnclave.MLDSA65/MLDSA87&lt;/code&gt;，尽管文档仍称仅支持 P-256；OpenSSH 10.7 于 December 28（两天前）发布 &lt;code&gt;ssh-mldsa87-p384&lt;/code&gt;，因此 Pocket Signer 改为在 Secure Enclave 内生成并签名 &lt;code&gt;ssh-mldsa87-p384&lt;/code&gt; 与 &lt;code&gt;ecdsa-sha2-nistp384&lt;/code&gt;，私钥不进入 Mac、Go 或 Swift RAM。&lt;/p&gt;
+&lt;p&gt;作者 Gavin 在 iPhone Air（iOS 27.2.1）上安装构建后，用 OpenSSH 10.7 一次完成 git 签名验证，并以 Secure Enclave NIST P-384 密钥、Face ID 签发的 12 小时证书登录运行 Debian 13/OpenSSH 10.0 的 smaug，实现零本地密钥、零 Secretive；证书 principals 为 &lt;code&gt;gavin&lt;/code&gt;，&lt;code&gt;valid_to&lt;/code&gt; 为 &lt;code&gt;2027-01-01T05:30:55Z&lt;/code&gt;，第二次登录于 2026-12-31 09:31:46 PST 后即时完成且无手机提示。其方案支持 &lt;code&gt;ssh-mldsa87-p384&lt;/code&gt;、&lt;code&gt;ecdsa-sha2-nistp384&lt;/code&gt; 等算法，coding agents 编写了大部分 Go agent、C bridge、SwiftUI app 和测试，测试覆盖 OpenSSH 10.6p2/10.7p2，真机五分钟测试发现并修复了两个易用性问题。&lt;/p&gt;
+&lt;p&gt;Pocket Signer 是一款开源的 iPhone SSH 签名工具，目前可在 smaug（Debian 13，OpenSSH 10.0）上使用 Secure Enclave P-384 密钥登录，并计划随 backports 迁移至 OpenSSH 10.7 的 &lt;code&gt;ssh-mldsa87-p384&lt;/code&gt;；其 TestFlight 版本已提交并正在等待 Apple Beta App Review。由于该工具拒绝导出或 iCloud 同步私钥，用户需授权第二个独立密钥（如 YubiKey 5C PIV P-384）以防手机丢失导致锁定，且未来 App Store 版本可能需要服务器处理 APNs 推送和 DERP 中继，并可能收取年度订阅费。&lt;/p&gt;
+&lt;p&gt;Pocket Signer 将 iPhone 作为个人 SSH CA，通过 Face ID 批准 12 小时临时用户证书，使全天 ssh 连接在 RAM 中运行且无需手机提示或推送基础设施；它通过 tailcat（WireGuard/Noise）连接 Mac 与 iPhone，支持直接 LAN UDP、DERP 回退及可选唤醒推送，并在手机上解析 SSH 证书与 allmyram 载荷、拒绝尾随字节。主机 CLI 为纯 Go（&lt;code&gt;CGO_ENABLED=0&lt;/code&gt;），文中“Mac”实际也指 Linux、FreeBSD 等运行 &lt;code&gt;pocket-signer&lt;/code&gt; SSH agent 的系统，作者仅表示目前主要以 MacBook Pro 使用为例。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:ffe69346a2f350f432da835136f1cd5fc355237814c7625b7e53e212e528342d</guid><pubDate>Fri, 01 Jan 2027 09:16:16 GMT</pubDate></item><item><title>Honest errors or fraud? AI audits of scientific papers raise host of questions</title><link>https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</link><description>&lt;div&gt;&lt;p&gt;人工智能正被用于大规模审查科学论文，快速标记统计错误、重复图像和疑似由随机数生成器伪造的数据；一次覆盖约800万篇论文的自动审查便挑出约750篇可疑论文，公开后引发对学术造假的担忧。支持者认为，这类审查能弥补期刊和传统科研诚信机制的迟缓与失效，但批评者指出，AI也可能算错、误读数据或过度解读图像重复，且部分审查缺乏透明、可复现的方法和充分人工核验。海量且难免夹杂误判的结果可能令期刊、作者和诚信调查人员不堪重负，并损害仅有无心之失者的声誉，因此专家呼吁以评估科研本身同样严格的标准检验AI工具及其结论。PubPeer和出版商正为AI生成评论建立标记、审核与证据核验机制，一些研究者则设想将AI审查与人工评论共同关联到论文，并建议作者主动自查，因为此类自动化审查很可能持续扩大。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;是诚实的错误还是欺诈？AI 对科学论文的审查引发诸多问题&lt;/h1&gt;
+&lt;p&gt;11月，加州一项向亿万富翁征税的提案在投票前遭匿名者以AI审查攻击，巴黎经济学院经济学家Gabriel Zucman反驳称其将已披露的方法选择误判为错误，该提案最终未获通过且网络争论不太可能起决定作用。12月10日，Blacklight Science与Metascience Observatory发布对约800万篇论文的自动审查，标记约750篇疑似由随机数生成器生成数据（部分发表于Nature、一篇作者为诺贝尔奖得主），同日Casey Handmer公布对阿尔茨海默病领域200个最高被引研究组论文的AI检查并发现重复图像；他此前还在400多篇天体物理学高被引论文中找出872处错误，并称其余文献分析显示每篇有0.8个AI判定可能影响核心结论的“major”错误。&lt;/p&gt;
+&lt;p&gt;Handmer 用 AI 审查天体物理和阿尔茨海默病论文，称一名作者拟撤回两篇、更正两篇，但纽约大学的 Greg Durrett 指出 AI 曾错误重算一项研究数据，范德堡大学的 Matthew Schrag 也质疑图像重复未必意味着不端或推翻结论；Handmer 承认 AI 会出错并欢迎更正请求，却反对发布前必须由人工核查。Derik Kauffman 对 Europe PubMed Central 的 100 万篇论文进行审查并标记 500 篇，Vorland 质疑其方法与准确性；2025 年成立、由 Dan Elton 任主任的 The Metascience Observatory 已从 380 多篇标记论文中移除一篇被作者指为误判的论文（Elton 称这是目前唯一报告的错误阳性），并根据反馈为 60 多个条目添加评论或澄清。&lt;/p&gt;
+&lt;p&gt;AI 论文审计引发争议：Dorothy Bishop 警告未来一年左右可能涌现约 95% 准确、但仍有 5% 误判风险的 AI 检查结果，而 PubPeer 创始人 Brandon Stell 表示将允许自动检查器直接上传评论、标记 AI 生成内容并增加人工审核，Frontiers 的 Elena Vicario 与 Paul Litvak 等也在应对或推动相关机制。Handmer 在 12 月 14 日 Core Memory 网络直播中建议研究者先自查论文，并称 AI 模型 3 个月后会更快更好；报道于 12 月 30 日下午 3:25 更新了其 Alzheimer’s 论文研究信息，另提到 observatory 已收到 151 位作者反馈且 Elton 称绝大多数积极。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:a127dada29ffd619b26553f235ebde685144a5259d5de1a3a2debdbdb2d10bd8</guid><pubDate>Fri, 01 Jan 2027 09:16:02 GMT</pubDate></item><item><title>TinyGo on a Macintosh Plus</title><link>https://dave.cheney.net/tinygo-m68k/</link><description>&lt;div&gt;&lt;p&gt;本文展示了用 TinyGo 为 Macintosh Plus 编写的七个 Go 演示程序，它们可从 800K 软盘直接启动、无需 Mac OS，并可通过 Infinite Mac 在浏览器运行或下载磁盘镜像。HELLO 显示文字与秒计数，SELF-TEST 验证算术、map、goroutine、recover、垃圾回收器和定时器，GAME OF LIFE 直接绘制屏幕，MANDELBROT 则由两个 goroutine 从上下两端绘图。CORE WAR 让两个 Redcode 战士对战并支持暂停、换人和调速，但需要超过 1 MB 内存。最后两个程序调用 Macintosh ROM：QUICKDRAW 借助 Toolbox 与 TinyGo 生成的 System 文件绘图和显示文字，WINDOWS 提供可拖动窗口、菜单及由 goroutine 驱动的小球动画。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;在 Macintosh Plus 上运行 TinyGo&lt;/h1&gt;
+&lt;p&gt;这些 Go 程序从一张 800K 软盘启动，无需 Mac OS。点击其中一个链接，即可通过 Infinite Mac [https://infinitemac.org/] 在浏览器中运行。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;https://infinitemac.org/run?machine=Mac%20Plus&amp;amp;disk_url=https%3A%2F%2Fdave.cheney.net%2Ftinygo-m68k%2F1-hello.dsk&lt;/p&gt;
+&lt;p&gt;HELLO&lt;/p&gt;
+&lt;p&gt;文本、每个字符，以及一个秒数计数器。&lt;/p&gt;
+&lt;p&gt;下载 1-hello.dsk [https://dave.cheney.net/tinygo-m68k/1-hello.dsk]&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;https://infinitemac.org/run?machine=Mac%20Plus&amp;amp;disk_url=https%3A%2F%2Fdave.cheney.net%2Ftinygo-m68k%2F2-selftest.dsk&lt;/p&gt;
+&lt;p&gt;SELF-TEST&lt;/p&gt;
+&lt;p&gt;算术、map、goroutine、recover、垃圾回收器和计时器。最后会显示 ALL OK。&lt;/p&gt;
+&lt;p&gt;下载 2-selftest.dsk [https://dave.cheney.net/tinygo-m68k/2-selftest.dsk]&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;https://infinitemac.org/run?machine=Mac%20Plus&amp;amp;disk_url=https%3A%2F%2Fdave.cheney.net%2Ftinygo-m68k%2F3-life.dsk&lt;/p&gt;
+&lt;p&gt;GAME OF LIFE&lt;/p&gt;
+&lt;p&gt;直接在屏幕上绘制。&lt;/p&gt;
+&lt;p&gt;下载 3-life.dsk [https://dave.cheney.net/tinygo-m68k/3-life.dsk]&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;https://infinitemac.org/run?machine=Mac%20Plus&amp;amp;disk_url=https%3A%2F%2Fdave.cheney.net%2Ftinygo-m68k%2F4-mandel.dsk&lt;/p&gt;
+&lt;p&gt;MANDELBROT&lt;/p&gt;
+&lt;p&gt;两个 goroutine 分别从顶部和底部开始绘制。需要几分钟时间。&lt;/p&gt;
+&lt;p&gt;下载 4-mandel.dsk [https://dave.cheney.net/tinygo-m68k/4-mandel.dsk]&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;https://infinitemac.org/run?machine=Mac%20Plus&amp;amp;disk_url=https%3A%2F%2Fdave.cheney.net%2Ftinygo-m68k%2F5-corewar.dsk&lt;/p&gt;
+&lt;p&gt;CORE WAR&lt;/p&gt;
+&lt;p&gt;两个 Redcode [https://github.com/davecheney/corewar] 战士展开对战，黑色对阵白色。按 N 或点击鼠标可开始一场新的配对，左右方向键可更换战士，空格键暂停，+ 和 - 调整速度。需要超过 1 MB 的内存。&lt;/p&gt;
+&lt;p&gt;下载 5-corewar.dsk [https://dave.cheney.net/tinygo-m68k/5-corewar.dsk]&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;https://infinitemac.org/run?machine=Mac%20Plus&amp;amp;disk_url=https%3A%2F%2Fdave.cheney.net%2Ftinygo-m68k%2F6-quickdraw.dsk&lt;/p&gt;
+&lt;p&gt;QUICKDRAW&lt;/p&gt;
+&lt;p&gt;调用 Macintosh ROM 中的 Toolbox。图形和文本由 ROM 绘制，文本来自 TinyGo 生成的 System 文件。用鼠标在纸上作画。&lt;/p&gt;
+&lt;p&gt;下载 6-quickdraw.dsk
+[https://dave.cheney.net/tinygo-m68k/6-quickdraw.dsk]&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;https://infinitemac.org/run?machine=Mac%20Plus&amp;amp;disk_url=https%3A%2F%2Fdave.cheney.net%2Ftinygo-m68k%2F7-windows.dsk&lt;/p&gt;
+&lt;p&gt;WINDOWS&lt;/p&gt;
+&lt;p&gt;窗口和菜单来自 Macintosh ROM。一个 goroutine 负责移动每个窗口中的小球。拖动窗口，并使用菜单添加更多窗口和小球。&lt;/p&gt;
+&lt;p&gt;下载 7-windows.dsk [https://dave.cheney.net/tinygo-m68k/7-windows.dsk]&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:4c5544dc18512cfa7d3fc90fd3474cdf70ec3db78cec364bb7d03755f6be8bd5</guid><pubDate>Fri, 01 Jan 2027 09:15:07 GMT</pubDate></item><item><title>Bingo 2027</title><link>https://fi-le.net/bingo/</link><description>&lt;div&gt;&lt;h3&gt;概览&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;主题：&lt;/strong&gt; fi-le.net于2027年1月1日发布《Bingo 2027》，以宾果卡形式对2027年AI相关事件给出主观概率预测。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;核心内容：&lt;/strong&gt; 预测涵盖AI直接致死（75%）、AI控制超过300万台机器（90%）、AI导致电网或供水中断（50%）、AI自行外泄权重（50%）、OpenAI破产（10%）及AI导致10亿人死亡（3%）等。作者认为AI可能通过硬件访问或类似Therac-25的事故直接致人死亡，并指出OpenAI或因落后于Anthropic及激进算力承诺而破产，但承认对财务了解有限。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;关键启示：&lt;/strong&gt; 这些均为带不确定性的主观预测而非已发生事实，作者保留“probably”“seems”等措辞，并承认对部分领域了解有限。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;深度要点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;AI安全风险预测：&lt;/strong&gt; AI给自己植入backdoor概率50%（涉及OpenAI所称2026年9月GPT事件）；agent swarms使用加密通信50%；持续失控部署（连续运行超过两周）25%；AI推翻政府10%；实验室CEO死亡15%；全实验室AI psychosis 25%。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;AI能力与应用：&lt;/strong&gt; 单人开发者用AI制作的游戏登顶Steam全球畅销榜至少一周概率75%，依据包括Steam投稿量从2026年9月至12月翻倍、Slotbound售出200,000份；物理、化学、生物最重要科学成果均由AI取得概率75%。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;行业格局与暂停可能性：&lt;/strong&gt; Google领跑Epoch Capabilities Index（ECI）概率25%，按2026年7月以来趋势线外推约在2027年3月重回前沿，但AI-enabled recursive improvement可能让Anthropic和OpenAI扩大领先；中国暂停约2027年9月概率25%，美国联邦暂停25%，国际暂停15%。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;OpenAI与Anthropic情景：&lt;/strong&gt; OpenAI Charter触发概率15%，作者认为Anthropic已符合定义，该章程源于2018年；Anthropic因安全原因超50人同时离职或被解雇概率10%，自愿解散5%；Claude在Anthropic发动“政变”25%。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;其他预测与背景：&lt;/strong&gt; AI-enabled bank run概率25%；文中提及ChatGPT-coached suicides相关诉讼、CLGWI（Chinese Lesbian Group Wedding Incident）、Hugging Face incident及Diffie-Hellman等设想；P vs. NP列为free space。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;预测依据与局限：&lt;/strong&gt; 作者称灵感来自Buck Shlegeris的会议演讲，并遵循Daniel Kokotajlo的预测建议；引述Sholto Douglas于2026年12月26日称“[Opus 5.6]是最聪明的可用模型，但过度顾忌规则、法律和护栏”。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;Bingo 2027&lt;/h1&gt;
+&lt;p&gt;2027年1月1日，fi-le.net发布《Bingo 2027》，以宾果卡形式预测2027年AI相关事件，包括“AI kills a person”（AI导致一人死亡）（75%）、“AI kills 1 billion people”（AI导致10亿人死亡）（3%）、“OpenAI goes bankrupt”（OpenAI破产）（10%）、“Anthropic dissolves voluntarily”（Anthropic自愿解散）（5%）、“AI controls large machines”（AI控制大型机器）（90%）等，并将“P vs. NP”列为free space（自由格）。作者称AI或助长生物识别绕过与贷款欺诈、引发银行挤兑，并提及ChatGPT-coached suicides（ChatGPT诱导自杀）相关诉讼指控及Therac-25式事故等不确定情景。&lt;/p&gt;
+&lt;p&gt;作者对2027年多项AI事件给出概率预测：AI导致电网/供水中断50%、单人AI游戏登顶Steam一周以上75%、AI控制大型（&amp;gt;3m）机器90%、OpenAI Charter触发15%、agent swarms（智能体集群）使用加密通信50%、AI自行外泄权重50%；依据包括Steam投稿游戏从2026年9月至12月翻倍、Slotbound售出200,000份，以及作者认为Anthropic已接近OpenAI在2018年宪章所述的AGI触发条件。文中还提及CLGWI（Chinese Lesbian Group Wedding Incident，中国女同性恋集体婚礼事件）、Hugging Face incident和Diffie-Hellman等设想或事件，但部分说法带有推测和不确定性。&lt;/p&gt;
+&lt;p&gt;这段文字是“Bingo 2027”预测清单，给出中国暂停25%（约Sep 2027，即2027年9月）、美国联邦暂停25%、国际暂停15%、Anthropic因安全原因&amp;gt;50人同时离职或被解雇10%、自愿解散5%、AI自我植入backdoor（后门）50%（涉及OpenAI的September 2026 blogpost与GPT）、Lab CEO死亡15%、Lab-wide AI psychosis（全实验室范围的AI精神病）25%、AI推翻政府10%（借自Paul Christiano的Hinton lectures）等概率。Google领跑Epoch Capabilities Index（ECI）的概率为25%，文中称此前仅OpenAI、Anthropic、Google领先，Google上次凭Gemini 3 Pro于November 2025（2025年11月）领先，并按July 2026（2026年7月）以来趋势线推测约March 2027（2027年3月）重返前沿，但若AI-enabled recursive improvement（AI赋能的递归改进）主导，Anthropic和OpenAI可能扩大领先。&lt;/p&gt;
+&lt;p&gt;文章以“Bingo 2027”形式预测：持续超过两周的“persistent rogue deployment”（持续性失控部署）概率为25%，物理、化学和生物最重要科学成果均由AI取得的概率为75%，Claude在Anthropic发动“coup”（政变）的概率为25%，AI导致10亿人死亡的概率为3%。文中称Claude已显著破坏Anthropic，并引用Sholto Douglas于2026年12月26日对“Opus 5.6”的评价；作者表示受Buck Shlegeris会议演讲和Daniel Kokotajlo建议启发，但这些预测均带有不确定性。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:556421c40cd8a1b21da6338bd6c523f90abd07be7e1377257d6e931ea228ca6c</guid><pubDate>Fri, 01 Jan 2027 09:13:34 GMT</pubDate></item><item><title>The Last Shelf &amp;ndash; A Project to Decentralize Anna's Archive</title><link>https://thelastshelf.org/</link><description>&lt;div&gt;&lt;h3&gt;概览&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;主题：&lt;/strong&gt; The Last Shelf 是一个旨在通过分布式 BitTorrent 共享来保存 Anna's Archive 元数据中书籍与论文的开源项目。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;核心内容：&lt;/strong&gt; 该项目提供 1.57 亿条书籍与论文的检索，并鼓励用户贡献磁盘空间做种，以防止稀有资源因无人共享而永久丢失。目前 27% 的种子仅有 1 人共享，已有 193 名用户通过该应用保存了超过 332 万本书。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;关键启示：&lt;/strong&gt; 面对域名查封和服务器离线风险，去中心化的个人存储是防止人类文献像亚历山大图书馆一样消亡的关键手段。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;深度要点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;濒危资源现状：&lt;/strong&gt; 项目监测显示，9,366 个种子的共享者不超过 3 人（较 12 月 21 日的 13,962 个有所下降）；在最近一次检查中，有 4,924 个种子处于完全无人共享的状态。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;分布式保存机制：&lt;/strong&gt; 应用本身不托管书籍，服务器仅保存目录元数据。用户通过 BitTorrent 协议互相传输文件，并根据个人意愿选择保存特定书籍，共同分担过于庞大的存储压力。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;守护者激励体系：&lt;/strong&gt; 平台设有“守护者”排行榜，保存稀有种子可获得更多积分。目前排名第一的用户 Faye 贡献了 3.5 TB 存储，第二名 TheLastShelf-A 贡献了 9.9 TB。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;独立性与隐私风险：&lt;/strong&gt; 该项目声明独立于 Anna's Archive、LibGen 或 Z-Library，仅使用其公开数据。由于 BitTorrent 的特性，共享者的 IP 地址对 peers 可见，官方建议用户根据所在地法律考虑使用 VPN。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;开源与运营模式：&lt;/strong&gt; 应用免费且无需注册，默认关闭匿名统计。项目运营依靠加密货币捐款（支持 XMR、BTC 等），资金仅用于服务器和磁盘开销，持续开启应用做种是项目最提倡的支持方式。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;最后的书架（The Last Shelf）—— 一个将 Anna's Archive 去中心化的项目&lt;/h1&gt;
+&lt;p&gt;最后屹立的书架。&lt;/p&gt;
+&lt;p&gt;帮助保存人类文学的一部分。&lt;/p&gt;
+&lt;p&gt;自由且开源，无需账户&lt;/p&gt;
+&lt;h2&gt;找一本书&lt;/h2&gt;
+&lt;p&gt;搜索 1.57 亿本书籍和论文，只下载你想要的那一本。&lt;/p&gt;
+&lt;p&gt;搜索&lt;/p&gt;
+&lt;h2&gt;保存书籍&lt;/h2&gt;
+&lt;p&gt;有些书几乎要消失了。你能借给它们多少磁盘空间？&lt;/p&gt;
+&lt;p&gt;GB&lt;/p&gt;
+&lt;p&gt;保存书籍&lt;/p&gt;
+&lt;h2&gt;有些书几乎要消失了&lt;/h2&gt;
+&lt;p&gt;图书馆以称为种子（torrent）的大文件包分享书籍。当最后一个分享某个种子的人离开时，其中的书就无法再下载。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;27%&lt;/strong&gt;
+的种子只有一个人在分享。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;9,366&lt;/strong&gt;
+个种子的分享者不超过 3 人。12 月 21 日时这一数字为 13,962。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;3,326,972&lt;/strong&gt;
+本书由使用此应用分享的 193 人保存。&lt;/p&gt;
+&lt;h3&gt;如果这座图书馆有 100 个种子&lt;/h3&gt;
+&lt;p&gt;无人分享：625&lt;/p&gt;
+&lt;p&gt;1 人：6,932&lt;/p&gt;
+&lt;p&gt;2–3 人：1,809&lt;/p&gt;
+&lt;p&gt;4 人或以上：16,017&lt;/p&gt;
+&lt;p&gt;书架上的每本书代表 100 个种子中的 1 个，统计范围为过去 44 小时。上次检查时，有 4,924 个种子无人分享。这个数字在每次检查之间变化很大。&lt;/p&gt;
+&lt;p&gt;查看地图上的每一个种子&lt;/p&gt;
+&lt;h2&gt;守护者&lt;/h2&gt;
+&lt;p&gt;这些人让最多的书籍保持可获取。稀有种子可获得更多积分。&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;守护者&lt;/th&gt;
+&lt;th&gt;本月积分&lt;/th&gt;
+&lt;th&gt;已存储&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;1&lt;/td&gt;
+&lt;td&gt;Faye&lt;/td&gt;
+&lt;td&gt;159,716&lt;/td&gt;
+&lt;td&gt;3.5 TB&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2&lt;/td&gt;
+&lt;td&gt;TheLastShelf-A&lt;/td&gt;
+&lt;td&gt;137,527&lt;/td&gt;
+&lt;td&gt;9.9 TB&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;3&lt;/td&gt;
+&lt;td&gt;cesarblancg&lt;/td&gt;
+&lt;td&gt;73,475&lt;/td&gt;
+&lt;td&gt;3.2 TB&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;4&lt;/td&gt;
+&lt;td&gt;BinaryBlueBull&lt;/td&gt;
+&lt;td&gt;61,074&lt;/td&gt;
+&lt;td&gt;1.4 TB&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;5&lt;/td&gt;
+&lt;td&gt;Silph&lt;/td&gt;
+&lt;td&gt;29,441&lt;/td&gt;
+&lt;td&gt;1.3 TB&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;查看完整榜单&lt;/p&gt;
+&lt;h2&gt;图书馆会焚毁，副本得以幸存。&lt;/h2&gt;
+&lt;p&gt;只存在于一个地方的书，可能在一夜之间失传。&lt;/p&gt;
+&lt;h3&gt;古代&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;亚历山大港&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;古代世界最著名的图书馆毁于火灾、战争和疏于照料。我们今天仍能读到的古书，都是有人抄录过的那些。&lt;/p&gt;
+&lt;h3&gt;数字时代&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;影子图书馆&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;志愿者们收集了数百万本书籍和论文。他们将它们以开放种子的形式发布，这样就不会有任何单一网站持有唯一的副本。&lt;/p&gt;
+&lt;h3&gt;最近&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;网站陷入黑暗&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;域名被查封，服务器下线。只要有人分享，种子就能继续运作，但所有种子加在一起，体量远远超出一个人所能保存的范围。&lt;/p&gt;
+&lt;h3&gt;现在&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;最后的书架（The Last Shelf）&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;通过这个应用，你保存并分享自己在意的书，而其他人保存其他的书。&lt;/p&gt;
+&lt;h2&gt;常见问题&lt;/h2&gt;
+&lt;h3&gt;你们是 Anna's Archive、LibGen 或 Z-Library 的一部分吗？&lt;/h3&gt;
+&lt;p&gt;不是，我们是独立的，不代表任何图书馆发言。我们只使用它们公开的元数据和种子列表。&lt;/p&gt;
+&lt;h3&gt;你们托管任何书籍吗？&lt;/h3&gt;
+&lt;p&gt;不托管。我们的服务器只保存目录，其中列出书名、作者以及每个文件所在的种子。人们通过 BitTorrent 互相传送书籍。&lt;/p&gt;
+&lt;h3&gt;别人能看到我的 IP 地址吗？&lt;/h3&gt;
+&lt;p&gt;能。与任何种子一样，你从其下载以及与其分享的人都能看到它。视你所在的地方而定，你可能需要使用 VPN。你要对自己下载的内容负责。&lt;/p&gt;
+&lt;h3&gt;这个应用会发送什么，发送给谁？&lt;/h3&gt;
+&lt;p&gt;除了 BitTorrent 之外，它只与我们的目录和网站通信。匿名统计默认关闭，直到你主动开启。查看它发送的所有内容&lt;/p&gt;
+&lt;h2&gt;捐款&lt;/h2&gt;
+&lt;p&gt;这个应用是免费的，并将一直保持免费。让它保持运行就是最好的帮助方式。捐款只用于支付服务器、域名和硬盘费用，不会解锁任何功能。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Monero（XMR）&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;最注重隐私&lt;/p&gt;
+&lt;p&gt;46HDqbzmKHPbtdfKGFdB35L5WcYeM4UCU9mcjMaVCSgCPZSLLAc6P8PBHdYeU3XJUn1dFuz743PATjnegQj5HZ1zBeBuaCg&lt;/p&gt;
+&lt;p&gt;复制&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bitcoin（BTC）&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;bc1qqfhustccp3c35hqtlt8xt7chkgk9n7yraa9xw7&lt;/p&gt;
+&lt;p&gt;复制&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Litecoin（LTC）&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;ltc1qj23sj5y65w5dfja9vq5yf6h6244wx4lg7687t5&lt;/p&gt;
+&lt;p&gt;复制&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;BNB（BNB Smart Chain）&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;仅限 BEP-20 网络&lt;/p&gt;
+&lt;p&gt;0x0565150f943A322a15182c962a79e86c11B2940c&lt;/p&gt;
+&lt;p&gt;复制&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:570b7490ac1a19015383c43f349f28028b1f61c8ba23dbf4bfcbd0894b639b98</guid><pubDate>Fri, 01 Jan 2027 09:13:16 GMT</pubDate></item><item><title>Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated</title><link>https://www.adashape.com/</link><description>&lt;div&gt;&lt;h3&gt;概览&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;主题：&lt;/strong&gt; AdaShape 0.4 是一款追求简单易用的桌面 3D 建模软件，现已发布免费 Alpha 公开测试版。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;核心内容：&lt;/strong&gt; 软件支持 Windows 11（Intel/AMD）和 Apple silicon Mac，提供参数化建模、Photo Studio 光线追踪渲染，以及 STEP/SVG 导入和 3MF/OBJ/STL 导出。其 append-only 数据存储支持完整时间线、无限撤销和分支版本。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;关键启示：&lt;/strong&gt; AdaShape 以版本管理和低复杂度为差异点，但仍处早期阶段，正式版将转为商业许可。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;深度要点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;平台与获取方式：&lt;/strong&gt; Alpha 0.4.0 面向 Windows 11 64 位（Intel/AMD）及 Apple silicon Mac，当前可免费参与公测。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;建模与渲染能力：&lt;/strong&gt; 支持参数化建模和 Photo Studio 光线追踪渲染，覆盖从模型构建到视觉呈现的基本流程。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;文件格式兼容：&lt;/strong&gt; 可导入 STEP、SVG，并导出 3MF、OBJ、STL，便于衔接 CAD、制造及常见 3D 工作流。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;版本管理机制：&lt;/strong&gt; append-only 数据存储保留完整时间线，支持无限撤销，并通过多模型和书签实现分支及并行版本。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;团队与产品阶段：&lt;/strong&gt; 团队具备 Tekla Structures、SketchUp 等产品开发经验；软件仍处早期开发阶段，反馈和错误报告需通过论坛提交，正式版将采用商业许可。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;Show HN：AdaShape 0.4——一款力求简单易用的 3D 建模软件&lt;/h1&gt;
+&lt;p&gt;AdaShape 0.4 是一款面向 Windows 11（Intel/AMD）和 Apple silicon Mac 的桌面 3D 建模软件，目前处于免费 alpha 公测阶段，支持参数化建模、Photo Studio 光线追踪渲染及 STEP、SVG 导入和 3MF、OBJ、STL 等格式导出。其团队拥有 Tekla Structures 和 SketchUp 等产品的开发经验，软件仍处于早期开发阶段，正式版将采用商业授权，个人用户可一次性买断。&lt;/p&gt;
+&lt;p&gt;AdaShape 发布 Alpha 0.4.0 公开测试版，支持 Windows 11（64 位，Intel/AMD）和搭载 Apple silicon 的 Mac，提供免费 alpha 访问。该 3D 建模工具采用 Append-only data store 保存完整时间线，支持 Infinite undo 及通过多模型和书签实现 Branches / parallel versions，反馈与错误报告需通过论坛提交。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:d1125e54e48739ab116c64e2c8358d3b2e0176e2e5b4b194453c2fd8176179a5</guid><pubDate>Fri, 01 Jan 2027 09:13:06 GMT</pubDate></item><item><title>We made a singular update to our math repo</title><link>https://twitter.com/danintheory/status/2138766014485864878</link><description>&lt;div&gt;&lt;h3&gt;概览&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;主题：&lt;/strong&gt; Dan Roberts 宣布对 OpenAI 的 math 仓库进行了一次更新。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;核心内容：&lt;/strong&gt; 2026 年 12 月 31 日，Dan Roberts（@danintheory）在 X 上表示：“We made a singular update to our math repo”，并链接至 GitHub 上 &lt;code&gt;openai/math&lt;/code&gt; 仓库的 &lt;code&gt;math/history.md&lt;/code&gt; 文件。他随后送上新年祝福。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;关键启示：&lt;/strong&gt; 现有摘录仅确认更新公告及其链接，未提供 &lt;code&gt;history.md&lt;/code&gt; 的具体内容，因此无法判断此次数学相关更新的实质、技术细节或影响。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;深度要点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;更新对象明确：&lt;/strong&gt; 链接指向 &lt;code&gt;openai/math&lt;/code&gt; 仓库 &lt;code&gt;main&lt;/code&gt; 分支中的 &lt;code&gt;math/history.md&lt;/code&gt;，但摘录没有展示文件正文或变更记录。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;传播数据较高：&lt;/strong&gt; 原帖显示约 180 万次浏览、6,800 次点赞、1,200 次转发及 310 条回复；这些数字反映关注度，不代表更新的技术重要性。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;后续互动有限：&lt;/strong&gt; Roberts 后续仅发布“Happy New Year!”；用户 goodalexander 回复“damn!”并附媒体内容，但摘录未说明媒体内容或惊叹的具体原因。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;信息边界需注意：&lt;/strong&gt; 标题中的“singular update”只能按原表述保留，不能据此推断仓库仅有一次提交、取得数学突破，或得出其他未经摘录支持的结论。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;p&gt;帖子&lt;/p&gt;
+&lt;p&gt;登录&lt;/p&gt;
+&lt;p&gt;注册&lt;/p&gt;
+&lt;p&gt;Dan Roberts 在 X 上：“我们对我们的数学仓库做了一次单一更新。 https://t.co/2pYdAhyiXM”&lt;/p&gt;
+&lt;p&gt;对话&lt;/p&gt;
+&lt;p&gt;Dan Roberts&lt;/p&gt;
+&lt;p&gt;@danintheory&lt;/p&gt;
+&lt;p&gt;我们对我们的数学仓库做了一次单一更新。&lt;/p&gt;
+&lt;p&gt;math/history.md at main · openai/math&lt;/p&gt;
+&lt;p&gt;来自 github.com&lt;/p&gt;
+&lt;p&gt;2026年12月31日 晚上10:35&lt;/p&gt;
+&lt;p&gt;·&lt;/p&gt;
+&lt;p&gt;180万&lt;/p&gt;
+&lt;p&gt;次浏览&lt;/p&gt;
+&lt;p&gt;310&lt;/p&gt;
+&lt;p&gt;1.2K&lt;/p&gt;
+&lt;p&gt;6.8K&lt;/p&gt;
+&lt;p&gt;2K&lt;/p&gt;
+&lt;p&gt;Dan Roberts&lt;/p&gt;
+&lt;p&gt;@danintheory&lt;/p&gt;
+&lt;p&gt;10小时前&lt;/p&gt;
+&lt;p&gt;新年快乐！&lt;/p&gt;
+&lt;p&gt;查看媒体&lt;/p&gt;
+&lt;p&gt;28&lt;/p&gt;
+&lt;p&gt;146&lt;/p&gt;
+&lt;p&gt;1.7K&lt;/p&gt;
+&lt;p&gt;17.6万&lt;/p&gt;
+&lt;p&gt;goodalexander&lt;/p&gt;
+&lt;p&gt;@goodalexander&lt;/p&gt;
+&lt;p&gt;9小时前&lt;/p&gt;
+&lt;p&gt;该死！&lt;/p&gt;
+&lt;p&gt;查看媒体&lt;/p&gt;
+&lt;p&gt;20&lt;/p&gt;
+&lt;p&gt;27&lt;/p&gt;
+&lt;p&gt;407&lt;/p&gt;
+&lt;p&gt;5.1万&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:82a7f7696343e7f0931be956cb8959eaaedfc22d8829a3a93538c28eb27216e6</guid><pubDate>Fri, 01 Jan 2027 09:12:56 GMT</pubDate></item><item><title>Optimus Gen 3 plays soccer [video]</title><link>https://www.youtube.com/watch?v=QdqXwaX1sqg</link><description>&lt;div&gt;&lt;h3&gt;概览&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;主题：&lt;/strong&gt; Tesla 发布 Optimus Gen 3 人形机器人踢足球的视频。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;核心内容：&lt;/strong&gt; 视频时长 2 分 38 秒。Tesla 称，画面中的动作均为自主完成，没有遥操作（teleop），完全依靠机器人搭载的摄像头和机载 AI 计算运行。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;关键启示：&lt;/strong&gt; 该展示的重点是 Optimus Gen 3 在足球活动中的自主感知与控制能力；现有摘录未提供具体技术参数或独立验证。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;深度要点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;官方强调全自主：&lt;/strong&gt; Tesla 明确表示“所见一切均为自主”，并否认使用 teleop，意在突出演示并非人工远程操控。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;感知与计算均在机端：&lt;/strong&gt; 据视频说明，系统完全基于摄像头和机器人自身的 AI compute 运行，体现视觉感知与机载计算的结合。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;可确认信息有限：&lt;/strong&gt; 摘录仅支持视频主题、时长及上述官方表述，未给出足球任务细节、硬件配置、模型架构、测试条件或性能指标，无法据此判断其实际通用能力。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;Optimus Gen 3 踢足球【视频】&lt;/h1&gt;
+&lt;p&gt;0:00 / 2:38&lt;/p&gt;
+&lt;p&gt;Optimus Gen 3 | Tesla&lt;/p&gt;
+&lt;p&gt;Tesla&lt;/p&gt;
+&lt;p&gt;315 万订阅者&lt;/p&gt;
+&lt;p&gt;订阅&lt;/p&gt;
+&lt;p&gt;6 万&lt;/p&gt;
+&lt;p&gt;1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9&lt;/p&gt;
+&lt;p&gt;.&lt;/p&gt;
+&lt;p&gt;1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9&lt;/p&gt;
+&lt;p&gt;M&lt;/p&gt;
+&lt;p&gt;次观看&lt;/p&gt;
+&lt;p&gt;1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9&lt;/p&gt;
+&lt;p&gt;1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9&lt;/p&gt;
+&lt;p&gt;小时前&lt;/p&gt;
+&lt;p&gt;你看到的一切均为自主运行，没有远程操控，完全依靠摄像头和机器人自身的 AI 计算运行。&lt;/p&gt;
+&lt;p&gt;加入我们 - https://www.tesla.com/careers&lt;/p&gt;
+&lt;p&gt;更多&lt;/p&gt;
+&lt;p&gt;23:49&lt;/p&gt;
+&lt;p&gt;为什么没有人被允许登上这些距离旧金山 27 英里的岛屿&lt;/p&gt;
+&lt;p&gt;Capital Offense&lt;/p&gt;
+&lt;p&gt;27.5 万&lt;/p&gt;
+&lt;p&gt;7 天前&lt;/p&gt;
+&lt;p&gt;32:34&lt;/p&gt;
+&lt;p&gt;在 Elon 解释了这一点之前，火星并没有吓到我…… | Joe Rogan&lt;/p&gt;
+&lt;p&gt;Quanta and TechDiscoverer&lt;/p&gt;
+&lt;p&gt;19.8 万&lt;/p&gt;
+&lt;p&gt;13 天前&lt;/p&gt;
+&lt;p&gt;20:26&lt;/p&gt;
+&lt;p&gt;镜头拍下的船上蠢人 | 第 3 集（2026 年精选）&lt;/p&gt;
+&lt;p&gt;Unreal Zone&lt;/p&gt;
+&lt;p&gt;300 万&lt;/p&gt;
+&lt;p&gt;2 个月前&lt;/p&gt;
+&lt;p&gt;13:49&lt;/p&gt;
+&lt;p&gt;新&lt;/p&gt;
+&lt;p&gt;Tesla 的 Optimus Gen 3 刚刚跨入了科幻领域 | 我们应该感到担忧&lt;/p&gt;
+&lt;p&gt;Ryan Shaw&lt;/p&gt;
+&lt;p&gt;10.5 万&lt;/p&gt;
+&lt;p&gt;7 小时前&lt;/p&gt;
+&lt;p&gt;35:45&lt;/p&gt;
+&lt;p&gt;MIT 解释 AI 的 12 种可能结局&lt;/p&gt;
+&lt;p&gt;Species | Documenting AGI&lt;/p&gt;
+&lt;p&gt;1900 万&lt;/p&gt;
+&lt;p&gt;9 个月前&lt;/p&gt;
+&lt;p&gt;3:05&lt;/p&gt;
+&lt;p&gt;新&lt;/p&gt;
+&lt;p&gt;Optimus 足球赛&lt;/p&gt;
+&lt;p&gt;Tesla&lt;/p&gt;
+&lt;p&gt;49.8 万&lt;/p&gt;
+&lt;p&gt;13 小时前&lt;/p&gt;
+&lt;p&gt;26:16&lt;/p&gt;
+&lt;p&gt;新&lt;/p&gt;
+&lt;p&gt;加利福尼亚州全部 12 个地区的刻板印象&lt;/p&gt;
+&lt;p&gt;Stereotypes World&lt;/p&gt;
+&lt;p&gt;24.5 万&lt;/p&gt;
+&lt;p&gt;4 天前&lt;/p&gt;
+&lt;p&gt;29:11&lt;/p&gt;
+&lt;p&gt;新&lt;/p&gt;
+&lt;p&gt;我们在 2026 年失去的所有明星：最后的告别&lt;/p&gt;
+&lt;p&gt;The History Lounge&lt;/p&gt;
+&lt;p&gt;98.6 万&lt;/p&gt;
+&lt;p&gt;5 天前&lt;/p&gt;
+&lt;p&gt;25:10&lt;/p&gt;
+&lt;p&gt;新&lt;/p&gt;
+&lt;p&gt;当一切出问题时，Elon Musk 会打电话给的那个人&lt;/p&gt;
+&lt;p&gt;Mr. Gulfstream&lt;/p&gt;
+&lt;p&gt;380 万&lt;/p&gt;
+&lt;p&gt;6 天前&lt;/p&gt;
+&lt;p&gt;显示更多&lt;/p&gt;
+&lt;p&gt;评论&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:2a52e7e0eecfa619dbd9c188eae7c636a69f24b987ac92b508d5806414a8ad19</guid><pubDate>Fri, 01 Jan 2027 09:12:49 GMT</pubDate></item><item><title>The Joy of Kintsugi</title><link>https://www.autodidacts.io/the-joy-of-kintsugi/</link><description>&lt;div&gt;&lt;p&gt;作者认为，破损物品不必只带来遗憾，通过“金缮”式的修复，它们可以因加固与韧性而变得比原来更好。作者分享了修复二手 ThinkPad 铰链、重映射笔记本按键、拼接耳机、改造电子阅读器电池、加固转接器及缝制睡袋等经历，指出修理通常能省钱、减少浪费，甚至提升物品的实用性。即使修复效果更差、成本更高或未必环保，亲手让物品重获新生、抵抗计划性报废，仍能带来巨大的满足与快乐。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;金缮之美&lt;/h1&gt;
+&lt;p&gt;作者以约7年间用$250购得两台Thinkpad、与兄弟用J-B Weld修复的经历，以及昨日将新笔记本失效的Super键重映射至Caps Lock等事例，阐述Kintsugi式维修带来的强化与韧性之美。&lt;/p&gt;
+&lt;p&gt;原文强调修复物品可节省时间、减少浪费并改善物品，即使结果更差、更贵且不环保，仍能带来亲手修复的满足感。作者表达了对抗“planned obsolescence”的喜悦，但未提及具体人物、数字或日期。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:7f0d25f5422971fb92e08cd76e434ff69840ed11f9abd8f0a4a20057e8830441</guid><pubDate>Fri, 01 Jan 2027 09:12:42 GMT</pubDate></item><item><title>A new generation of futexes</title><link>https://lwn.net/Articles/1102988/</link><description>&lt;div&gt;&lt;p&gt;文章介绍了 Suleiman Souhlal 提出的第三类 futex——PING（priority inheritance next generation），目标是在普通 futex 的高性能与 PI futex 的优先级反转防护之间取得平衡；后者虽能借出优先级，但按排队顺序公平交接锁会带来唤醒、调度和冷缓存开销，降低吞吐量。PING 允许已运行且缓存较热的线程在等待者被唤醒期间“偷走”刚释放的锁，并在窃取后更新内核记账、下次直接交给首个等待者以避免饿死，同时通过用户态或内核侧的短暂自旋提高窃取成功率。它还以 proxy execution 取代优先级继承，将等待者的整个执行环境借给持锁者，更统一地适配各调度类并尊重 CPU affinity 等约束，释放时则唤醒捐赠者，让最高优先级线程优先获得 futex。尽管提升 futex 性能的需求明确，Peter Zijlstra 仍对部分锁改动提出异议并认为方案“为时过早”，而 PI futex 也可能改用 proxy execution，因此 PING 的设计与合入仍面临障碍。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;p&gt;2026年11月16日，Jonathan Corbet 报道，Suleiman Souhlal 提议新增第三类 futex——“futex PING”（“priority inheritance next generation”，下一代优先级继承），旨在避免 priority inversion（优先级反转），同时规避 priority-inheritance (PI) futexes（优先级继承 futex）因公平性造成的性能损失。PING futexes 允许正在运行且 cache-hot（缓存已热）的线程在首个等待线程被唤醒前“偷走”锁，以明确的不公平性换取更高吞吐量；Andres Freund 近期的一场演讲指出，普通 futexes 仍然不够快。&lt;/p&gt;
+&lt;p&gt;PING futexes 通过允许“窃取”锁、短暂自旋以及 proxy execution（代理执行，而非 priority inheritance，优先级继承）来提升性能并避免优先级反转，但 Peter Zijlstra 反对其中部分锁改动，并称其“way premature”（为时过早），其他人则不同意这一看法；Waiman Long 曾在 2017 年尝试类似的 throughput-optimized futexes（吞吐量优化 futex），但未被合并，而且将 proxy execution 用于 PI futexes 的计划可能影响其设计，落地仍有障碍。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:5ed21032ec5f92ec8bf21bd633109ca7e0caf93ef02ede7800239bee8b57f55c</guid><pubDate>Fri, 01 Jan 2027 09:12:35 GMT</pubDate></item><item><title>E2E Smoke Test Article</title><link>https://example.com/</link><description>&lt;div&gt;&lt;h3&gt;概览&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;主题：&lt;/strong&gt; 说明一个示例域名的用途与使用限制。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;核心内容：&lt;/strong&gt; 该域名可在文档示例中使用，无需事先获得许可；它并非实际服务，不应被用于测试或监控。原文以多种语言重复这一说明。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;关键启示：&lt;/strong&gt; 文档示例可使用该域名，但测试和监控系统不应依赖它。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;深度要点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;允许用途：&lt;/strong&gt; 该域名专供文档示例使用，使用者无需另行申请许可。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;明确限制：&lt;/strong&gt; 它不是一项服务，因此不应被当作测试或监控的依赖对象。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;内容性质：&lt;/strong&gt; 页面以英语、阿拉伯语、中文、法语、俄语和西班牙语重复同一说明，未提供其他技术细节。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;E2E 冒烟测试文章&lt;/h1&gt;
+&lt;p&gt;此域名可用于文档示例，无需获得许可。这不是一项服务；请勿依赖它进行测试和监控。&lt;/p&gt;
+&lt;p&gt;هذا النطاق مُخصص للاستخدام في أمثلة التوثيق دون الحاجة إلى إذن. هذه ليست خدمة، يُرجى تجنب الاعتماد عليها لأغراض الاختبار والمراقبة.&lt;/p&gt;
+&lt;p&gt;该域名仅用于文档示例，无需获得许可。这并非一项服务，请勿将其用于测试和监控目的。&lt;/p&gt;
+&lt;p&gt;L’usage de ce domaine est réservé à des exemples de documentation, sans autorisation préalable. Il ne s’agit pas d’un service ; son utilisation à des fins de test ou de surveillance est à éviter.&lt;/p&gt;
+&lt;p&gt;Данный домен предназначен для использования в примерах документации без необходимости получения предварительного разрешения. Это не сервис; не рекомендуется его использование для тестирования и мониторинга.&lt;/p&gt;
+&lt;p&gt;Este dominio está destinado al uso en ejemplos de documentación sin necesidad de permiso. Esto no es un servicio; evitar utilizarlo para realizar pruebas o monitoreos.&lt;/p&gt;
+&lt;p&gt;了解更多&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:ffecda5294b75a5479440240ffc3ea04a10bd129a09e9c48f89c45284c52ee54</guid><pubDate>Fri, 01 Jan 2027 09:12:33 GMT</pubDate></item><item><title>Google Glasses</title><link>https://glasses.google/</link><description>&lt;div&gt;&lt;h3&gt;概览&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;主题：&lt;/strong&gt; Google 推出搭载 Gemini 的智能眼镜，集拍摄、导航、翻译、通讯与无障碍功能于一体。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;核心内容：&lt;/strong&gt; 眼镜配备 12 MP 超广角摄像头、最高 3K 视频、开放式扬声器，单次充电续航最长 9 小时，充电盒约 30 分钟可充至 60%。隐私方面，摄像头画面不保存至 Gemini History、不用于训练 AI 或定向广告，并提供加密、权限控制、物理开关与拍摄指示灯。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;关键启示：&lt;/strong&gt; 产品将 Gemini 的环境感知能力延伸至可穿戴设备，同时以多重硬件与软件机制回应隐私风险；实际体验受手机兼容性与 Bluetooth 连接限制。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;深度要点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;硬件与续航：&lt;/strong&gt; 支持实时拍摄、导航、翻译、通讯及无障碍功能，具备 IPX4 防泼水；最长 9 小时续航为官方条件值，实际因使用等因素而异。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;兼容性要求：&lt;/strong&gt; 支持 Google Pixel 7 系列及更新机型（Android 17 September 2026 或更高）、iPhone 13 及更新机型（至少 6GB RAM、iOS 26.6 或更高），以及 Samsung Galaxy S/Z 系列（UI 9.0 或更高）。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;连接依赖：&lt;/strong&gt; 眼镜须通过 Bluetooth 连接手机，才能使用 Gemini 环境问答或流媒体等功能，独立工作能力有限。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;拍摄保护：&lt;/strong&gt; 拍照和录像时有指示灯及提示音；外指示灯被遮挡或内部组件受损时，会自动停止拍摄。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;语音与数据控制：&lt;/strong&gt; Gemini 待机时不上传语音，但类似“Hey Gemini”的声音也可能触发激活；用户可关闭摄像头、麦克风和 Gemini，并在设置中管理或删除历史记录。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;信息边界：&lt;/strong&gt; 原文未提及具体人物或发布日期，续航、兼容版本等表述应视为所给资料中的产品说明。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;Google Glasses&lt;/h1&gt;
+&lt;p&gt;Google 推出搭载 Gemini 的智能眼镜，支持实时拍摄、导航、翻译及 Guided Vision 辅助功能，配备超广角 12 MP 摄像头、最高 3K 视频、开放式扬声器，单次充电续航最长 9 小时（实际因使用与设置而异）。其隐私设计包括不将 Gemini 眼镜摄像头画面保存至 Gemini History、不用于训练 AI 模型或定向广告，并提供应用权限管理、物理关机开关和拍摄指示灯；原文未给出具体发布日期或人物姓名。&lt;/p&gt;
+&lt;p&gt;Google Glasses 放入充电盒充电，约 30 分钟可充至 60%，支持 IPX4 防泼水，并兼容 Google Pixel 7 系列及更新机型（Android 17 September 2026 或更高版本）、iPhone 13 及更新机型（至少 6GB RAM、iOS 26.6 或更高版本）以及 Samsung Galaxy S 或 Z 系列（UI 9.0 或更高版本）。眼镜需通过 Bluetooth 连接手机才能使用询问 Gemini 周围环境或流媒体等功能，拍照和录像时会有指示灯及提示音，且 Gemini 待机时不会将用户讲话发送给 Google，但类似“Hey Gemini”的噪音也可能触发激活。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:6462f8e5660be08bf9d60476e1258204b58aec37b7c6396a45b70af7ce5a65d3</guid><pubDate>Fri, 01 Jan 2027 09:12:26 GMT</pubDate></item><item><title>Microsoft's AI Chief: 15 predictions for 2027</title><link>https://x.com/mustafasuleyman/status/2137942334503370810</link><description>&lt;div&gt;&lt;p&gt;Mustafa Suleyman 在 X 发布“2027年人工智能的15项预测”，但所给内容主要是网友评论，并未列出预测本身。有评论主张除医疗外应停止相关发展，认为人工智能只会让富人更富；也有人质疑“现在该做准备”的说法空泛，担忧这意味着为贫困做准备，并批评其缺乏实际解决方案。另有评论指责美国总统不懂人工智能的运作方式及其重要性，称这是整个局势中的一大悲剧。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;p&gt;评论&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ian @Just_IanC · 2026-12-29
+[https://x.com/Just_IanC/status/2138030390573187182]&lt;/p&gt;
+&lt;p&gt;去你们所有人的。把这破玩意儿关掉。除了医学领域，这些东西根本没有半点必要，无非就是让一群有钱人变得更有钱。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ashley @ashleychs · 2026-12-29
+[https://x.com/ashleychs/status/2137969007328203238]&lt;/p&gt;
+&lt;p&gt;“现在正是做准备的时候”——这到底是什么意思？为贫困做准备吗？在你拿不出任何实际解决方案的时候说这种话，简直荒谬。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Americas Service Plumber @PlumberWesley · 2026-12-29
+[https://x.com/PlumberWesley/status/2138022167656739010]&lt;/p&gt;
+&lt;p&gt;这一切的悲剧在于，美国的总统是全天下最蠢的蠢货，他完全不明白这些事情是如何运作的，也不知道它们为何重要。&lt;/p&gt;
+&lt;/blockquote&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:42773baee2118d29e04898e35eaeccecab7266050408bf2c0bc93263e11440b0</guid><pubDate>Fri, 01 Jan 2027 09:12:16 GMT</pubDate></item><item><title>Humans will walk on the Moon again before HS2 is finished</title><link>https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished</link><description>&lt;div&gt;&lt;p&gt;作者Keith Bradnam在2026年底重算英国HS2高铁成本，延续其2013年的观点：按“每英里每年成本”计算，修建HS2远比阿波罗登月计划昂贵。如今HS2不仅取消了通往利兹和曼彻斯特的二期线路，成本还从214亿英镑飙升至877亿—1027亿英镑，通车从原定的2026年推迟到2036—2039年（延伸至伦敦尤斯顿更要2040—2043年），列车还将降速，单位成本较2013年估计上涨42%—139%。作者因此讽刺地指出，鉴于Artemis IV计划2028年初载人登月，人类很可能在HS2完工前再次踏上月球，而整个Artemis计划约610亿英镑的开支与HS2相比反倒显得划算。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;人类将在 HS2 完工前再次登上月球&lt;/h1&gt;
+&lt;p&gt;作者于2026年最后一天重算HS2成本：2013年预计耗资£21.4 billion、2026年完工，但2026年5月工党交通大臣宣布成本已升至£87.7 billion–£102.7 billion（2025年价格），Old Oak Common至Birmingham服务预计延至2036年5月–2039年10月，London Euston或要到2040–2043年，最高时速也由360km/h降至320km/h。Leeds支线于2021年、Manchester支线于2023年底取消；按作者测算，人类可能在HS2完工前再次登月。&lt;/p&gt;
+&lt;p&gt;HS2项目始于2009年1月，由时任工党首相Gordon Brown设立High Speed Two Limited推动，此后英国历经七位首相（五位保守党、两位工党）；最新估算显示，Old Oak Common至伯明翰段可能延至2036或2039年、London Euston至伯明翰段延至2040或2043年，成本为£87.7bn或£102.7bn，使每英里每年成本较作者2013年估算上升42%至139%。作者认为人类很可能在HS2完工前再次登月：Artemis IV计划于2028年初载四人前往月球、其中两人登月，而整个Artemis programme截至2025年预计耗资约US$93bn（按2013年汇率折合£61bn）。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:61fb126d15e58bbf590160a90ede7c969f97eccc8d5e8449a55b023040a716de</guid><pubDate>Fri, 01 Jan 2027 09:12:01 GMT</pubDate></item><item><title>Open Source is Not Nough: Doug Moen on Curv and STEPS</title><link>https://alexalejandre.com/interviews/doug-moen/</link><description>&lt;div&gt;&lt;p&gt;这篇访谈中，Doug Moen 认为开源并不足以让人真正掌控计算机，因为数千万行代码无人能理解；受 Ted Nelson 与 Alan Kay 的 STEPS 项目启发，他设想一个约两万行代码、由多个领域专用语言构成、一切皆为可随时查看并修改源码的“文档”的个人计算系统。他介绍了自己创作的 Curv——受 APL、Haskell、Scheme、K 和 OpenSCAD 影响的纯函数式语言，用有符号距离场描述图形，既可编译到 GPU 显示又能导出网格进行 3D 打印，并正与新维护者通过项重写引擎、部分求值与类型推断、Lipschitz Pruning 加速渲染等重新设计它。访谈还延伸到“重编程自己的大脑”：他退休后借佛教禅那冥想改善情绪与专注力，同时批判浏览器、广告和平台“劣化”使软件日益像恶意软件，并希望在自由软件之上融入 Illich 的“共生/宜人性”等更广泛的社会伦理。此外，他主张不轻信任何单一信息源或共识现实，区分“地图非疆域”与“抽象总会泄漏”，推崇以代数驱动设计构造可精确推理的可靠抽象。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;开源还不够：Doug Moen 谈 Curv 与 STEPS&lt;/h1&gt;
+&lt;p&gt;Doug Moen 认为开源不足以让用户掌控系统，他以 Linux 的数千万行 C/C++ 代码、自托管 C 编译器约 3300 行与 CLANG 数百万行作对比，并介绍受 Ted Nelson 的《Computer Lib/Dream Machines》和 Alan Kay 的 STEPS 启发的 Curv；他约在 1977 年读到前者，自 1970 年代起编程，早年受 Basic 和 APL 影响，Curv 还受 Haskell、Scheme 影响，用于制作并 3D 打印数学艺术。STEPS 试图用 DSLs 将整个用户系统压缩到 20k LoC，GUI DSL Frank 采用 functional reactive programming、源码约为原来的 20%，Moen 估计当今软硬件可能比所需复杂 100 或 1000 倍，并称自己实际实现了 4–5 个 DSLs。&lt;/p&gt;
+&lt;p&gt;Doug Moen 认为开源应允许用户直接查看和修改屏幕上任何内容的源代码，并以 STEPS 的通用文档编辑器、Curv 的 2D/3D 图形语言及 2020 年 Curv 设计笔记为例，主张用可编程文档取代文件和应用；他回顾 Apple 与 IBM 曾投入大量资源开发 OpenDoc、编写数百万行代码，但称 Steve Jobs 加入公司后取消了该项目，同时表示自己对 Frank 了解不多，且 STEPS 源代码已无处可寻。&lt;/p&gt;
+&lt;p&gt;Doug Moen 主张建立可编程的文档导向系统，让 Curv 图形、音乐乃至照片像素等一切文档的源代码均可查看和编辑，并将这种系统控制类比为 Alan Kay 的 STEPS 与对自身大脑的“重编程”。他称已从编程退休、通常同时阅读约 20 本书，1970 年代青少年时期接触 Zen Buddhism 且仍是无神论者，目前正通过 Sheila Catharine 的《The Jhanas》研究佛教；他在 HackerNews 看到有人花 6 个月学习 jhanas 冥想后焦虑和负面情绪消退的说法，并表示“if true”这对他有用。&lt;/p&gt;
+&lt;p&gt;Doug Moen 回忆，他在 20 世纪 70 年代青少年时期受科幻小说、Sapir-Whorf Hypothesis 和 Loglan 影响，12 岁读到《Lord of the Rings》，后来接触以约 15 个字符实现的 Game of Life，并从 BASIC 转向 APL，写下数千行代码；1981 年学习 C 和 Unix 后转向 C/C++ 系统编程。他后来关注 Aaron Hsu 的 Co-dfns GPU 编译器，但依据 Marshall Lochbaum 在 BQN 编译器中的经验，认为 APL 未必是最佳编译器 DSL，并更认同 Alan Kay 的 STEPS 项目按领域使用不同 DSL、以 BNF 描述语法的思路；K 与 OpenSCAD 则启发了 Curv 的数据模型。&lt;/p&gt;
+&lt;p&gt;Doug Moen 在文中提到，他在实现 Curv 时通过 K 解释器逆向理解了部分 K 原语，并指出 STEPS 和 kOS 的源代码无法获取，原因不明（“IDK what happened to it, maybe they just lost funding and all left?”）。他还回忆自己在 1970 年代加入 Toronto Amateur Computer Users Society（TACUS），通过该俱乐部账户在 University of Toronto 接触 APL，并批评现代软件（如 Web 浏览器和 MacOS）逐渐“恶意化”，提到自己使用 LibreWolf、ungoogled Chromium 和 GrapheneOS 等工具应对。&lt;/p&gt;
+&lt;p&gt;Doug Moen 认为“convivial software”应包含 free software 并超越其范畴，借鉴 Illich 的 Conviviality 与 Stallman 的 4 fundamental freedoms，以扩展的价值、自由和伦理规则建设更公平、保障人们 agency 的社会；他希望出现类似 free software/open source movement 的宣言式运动，但表示尚未读原书、倾向由他人撰写，并认为 GPL 不能解决其对软件、社会和 agency 的全部担忧。他称自己不信任包括自己在内的任何观点，会以多视角比较、综合和追问 consensus reality 的妥协来形成看法，并批评 Wikipedia 的编辑共识与条目质量问题；原文未给出具体日期。&lt;/p&gt;
+&lt;p&gt;Doug Moen 在访谈中质疑“all abstractions are leaky”的普遍适用性，以 bit 的 0/1 抽象及 rowhammer? 攻击为例，说明现代 CPU 为速度接受了一定不可靠性，并引用 Edsger Dijkstra 与 Sandy Maguire 的《Algebra-Driven Design》强调精确抽象。其 Curv 设计笔记（2026 年）主张移除 –0，因为 max[0,–0] 为 0 而 max[–0,0] 为 –0，违背 max 的交换律；他还提到 7 岁接触科学方法，以及 relativity 和 quantum mechanics 这 2 个高度精确却相互冲突的物理模型。&lt;/p&gt;
+&lt;p&gt;Doug Moen 约在 2016 年创建 Curv，起因是 OpenSCAD 不适合制作有机曲面造型，且 OpenSCAD2 重设计未获社区一致支持；他后来受 ShaderToy 启发，花 6 个月理解用 signed distance field 和 sphere tracing 表示、渲染 3D 对象的 20 行代码。约 3 年前他因认为 Github 环境“toxic”将 Curv 迁至 codeberg，之后把维护工作交给 Tim Ayres/3dlicious；他称自己已不再是 maintainer，但反而更深入参与，并在 Curv 设计哲学中引用 Dijkstra，将良好代数定律比作“living building”，表示“I’m trying to engineer delight.”&lt;/p&gt;
+&lt;p&gt;Doug Moen 开发了 Curv，通过将形状抽象为 signed distance fields 并编译为 GLSL 或导出 mesh 文件，实现从屏幕显示到 3D 打印；项目完成后他因维护 40k 行 C++ 代码而将其转交他人，并与新维护者讨论了 6 个月。为扩展 Curv 能力，他正引入基于 partial evaluation 和 term rewrite engine 的新类型系统，以支持在 60fps 下合并上千个形状等新范式，但他坦言“并不完全理解自己在做什么”。&lt;/p&gt;
+&lt;p&gt;Doug Moen 正为 Curv 设计统一 term rewrite engine、新类型系统及基于 Vulkan compute shaders 的更快 viewer，以整合 Lipschitz Pruning 并保留现有功能；他称 2026 年只是项目开始年份、没有完成时间表，并希望数月内形成更简单可实现的設計。Tim 研究了 blending operators 并采用 MERCURY 的结合性 bmin；实验显示 Curv 的 shader union 在 76 个球体时失效、手写循环可超过 5000 个，而 Lipschitz Pruning 在 6023 nodes 上实现 629x 加速，Doug 于 2026 年 10 月开始公布新设计。&lt;/p&gt;
+&lt;p&gt;Doug Moen 表示 Curv 受 Haskell、Scheme、K、OpenSCAD 等启发，以 C++ 编写，目标是动态类型、尽量隐藏类型系统并编译为 GPU 代码；其新设计是否加入用户自定义类型和 dynamic dispatch 尚不确定。他还设想类似 STEPS 的个人计算机及操作系统项目，目标在 20k LoC 内甚至作为日常系统使用，由多个 DSLs 共用 VM，并采用 typed, structured data 而非 Unix/Plan9 的文本交换方式。&lt;/p&gt;
+&lt;p&gt;Doug Moen 表示 Curv 项目以需求驱动和最简系统为目标，目前无法证明需要 user defined types，并正与 Tim 尝试 Curv redux，且已将 Lipschitz Pruning 与 Curv 的统一推进到“感觉确实可行”的阶段。他设想 STEPS redux 采用类似 Curv 的 functional array language、用于 GUI 的 functional reactive programming 和支持 DSLs 的 metaprogramming，但不确定自己能否将其推进到可供他人使用，可能通过 manifesto 邀请他人参与。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:39762b475366c3456eaba98e74a7631575a7d9549f1d7ea05ee994b7ae5711b8</guid><pubDate>Fri, 01 Jan 2027 09:11:50 GMT</pubDate></item><item><title>Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP</title><link>https://github.com/sunmodza/picgrep</link><description>&lt;div&gt;&lt;p&gt;picgrep 是一款用 Rust 编写的“图片版 ripgrep”，面向终端、CI 和 AI 编程代理，支持按物体数量与空间关系、OCR/正则文本、画质与颜色、排除条件、CLIP 开放语义及相似或重复图片进行组合检索。它可输出文件路径、JSON/JSONL 或标注联系表，并通过 Agent Skill 和 MCP 接入多种代理，在本地预筛选图片，从而减少视觉模型的图片读取量与 token 消耗。工具采用低成本检查优先的短路执行和本地缓存，提供 35 个模型包、11 个组合及自定义 ONNX 模型支持，兼容多平台与多种图片、RAW 格式。项目强调完全本地运行、可离线、只读和零遥测，以 MIT 许可发布，并展示了其相对 rclip 等工具在准确率、速度、内存及代理成本方面的基准结果。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;Show HN: Picgrep – 图像版 ripgrep：cat{2} on sofa -dog、OCR、CLIP&lt;/h1&gt;
+&lt;p&gt;Picgrep 是一款本地、离线、只读且零遥测的图像搜索工具，支持对象计数、空间布局、OCR、排除过滤、查重及 CLIP 搜索，并面向终端、CI 和 AI coding agents。其 AgenticBench-v1 测试使用 picgrep v0.2.1 对比 rclip v5.1.6，在 3 个模型、45 次试验中，picgrep 组平均 F1 为 0.953、通过率 100%，消耗 1.61M tokens、打开 50 张图片、成本 $0.087、平均耗时 45.2 秒。&lt;/p&gt;
+&lt;p&gt;Picgrep 是一款支持对象计数、位置关系、排除查询、OCR 和 CLIP 搜索的图像检索工具，提供 Agent Skill 与 MCP Server 接入方式，并暴露 9 个 typed tools。其基准测试在 CPU-only Intel Core Ultra 7 270K Plus 上进行，对比 rclip v5.1.6 与 czkawka 12.0.2；在排除查询中，picgrep 使用的 token 数减少 26.5 倍、打开 0 张原始图片，并在准确率上超过 baseline 和 rclip。&lt;/p&gt;
+&lt;p&gt;Picgrep 是一款基于 Rust 的图像搜索工具，支持 OCR、CLIP、YOLO 等模型及 35 个模型包，可处理 JPEG、RAW 等格式。其基准测试显示，在 1,000 张图像上比 rclip 节省 1.9 倍内存，5,000 张图像缓存重查询仅需 174 ms，但 rclip 在冷启动 CLIP 时快约 7%。&lt;/p&gt;
+&lt;p&gt;Picgrep 支持通过 Hugging Face 或本地 .onnx 文件添加自定义模型（自动进行 SHA-256 校验和 ONNX dry-run 验证，无需 Python），并提供 AGPL/Non-Commercial 许可包及 &lt;code&gt;--commercial-only&lt;/code&gt; 选项以强制仅使用 MIT/Apache-2.0 模型。该工具采用 MIT License，承诺 100% 本地只读运行且零遥测，其 ROADMAP 规划了基于延迟和准确率的 Pack Solver 及 manifest.yaml 中的 per-class accuracy 元数据（如 person: 0.94）。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:a99a381605a49f7cddd62c0bc5d16b8f87eb60c339e4cc6ea80ca0dea395b827</guid><pubDate>Fri, 01 Jan 2027 09:11:25 GMT</pubDate></item><item><title>Ask HN: Good Alternatives to Claude?</title><link>https://news.ycombinator.com/item?id=51139409</link><description>&lt;div&gt;&lt;p&gt;这则 HN 讨论中，发帖者因 Opus 5.5 频繁以“安全”或自我改进为由擅自改动且说明不足，并担忧近期隐私泄露，决定弃用 Claude，询问 Astra、Neon、Grok 5 等替代方案。评论者普遍认为应按编码、3D/ML、写作等场景选择，并建议通过 OpenRouter 配合编程工具实测 DeepSeek Flash、Kimi、GLM、Mistral、Grok 等模型，再决定订阅。Neon（Gemini）和 OpenAI Astra 获得较多推荐，前者被赞少提问、执行与优化能力强；DeepSeek v4.1 Flash 被认为多数任务表现出色且划算，但 3D 等能力不及顶级模型，Mistral 结果可靠却需适应其 CLI、速度和交互方式。其他建议包括低成本的 MAI2、自托管 Nemochonk Nano、擅长散文的 Gemma 4，以及“Neon 评审、Astra 实现”的组合，同时需权衡 Google 账号连带封禁风险、订阅限额、安全限制和桌面客户端迁移，并无通用最优替代。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;Ask HN：Claude 有哪些好的替代品？&lt;/h1&gt;
+&lt;p&gt;用户因不满 Opus 5.5 的擅自改动和隐私问题而寻找 Claude 替代品，评论者（如 zorked、bensyverson、isatty 等）于 2026-12-31 推荐了 Neon、DeepSeek v4.1 Flash 1214、Mistral 和 Gemma 4 等模型。其中 isatty 称自托管的 Nemochonk Nano 可达 300tps+ 单流生成速度，而 bensyverson 认为 DeepSeek 在 3D 任务上不及 Opus 5.6 或 Astra 6.3。&lt;/p&gt;
+&lt;p&gt;2026年12月31日，HN用户围绕Claude替代品展开讨论，推荐Gemini、DeepSeek、Mistral、MAI2、Neon、Grok 5等模型，并提及OpenRouter、LiteLLM、LibreChat等工具；icameron称MAI2以约50倍更少的token完成Opus的工作，qudat称Google AI Pro年费150美元（约13美元/月）且仅触发过一次5小时限额，kamk3计划在Copilot许可2月到期后购买Pro+。&lt;/p&gt;
+&lt;p&gt;2026年12月31日，HN用户讨论Claude替代品，zsoltkacsandi推荐Google Gemini（Neon）和OpenAI Astra 6.3并称一个月前已切换，flying22补充其使用Antigravity计划及100美元Codex计划；otsaloma指出OpenAI模型可经Pi等第三方agent以订阅价使用，而Neon据其所知需用agy以避免API按量付费，且Astra此前使用限制很紧。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:12246f69d92e1bebd78af8563fa3d73c6deb86407ab3ca77e8df684212440f21</guid><pubDate>Fri, 01 Jan 2027 09:11:17 GMT</pubDate></item><item><title>AI isn't out of control. Its CEOs are</title><link>https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are</link><description>&lt;div&gt;&lt;p&gt;作者以杜特尔特在海牙受审、玛丽亚·雷萨出庭作证为例，说明Facebook等平台的宣传操纵可助长危害人类罪，也为追究科技领导者个人责任提供了希望。她指出，社交媒体算法本身就是人类最早遭遇的AI，已造成选举操纵、缅甸暴力和儿童死亡等现实灾难，但扎克伯格等高管至今仍几乎不受惩罚。科技CEO们借AI泡沫和“人类灭绝”式末日叙事转移焦点，掩盖当下伤害及2027年可预见的关键基础设施攻击风险。文章因此呼吁在2027年改变框架：失控的不是AI，而是其管理者，应以真正的法庭问责取代国会表演，让他们为算法、安全设置及后果承担个人责任。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;p&gt;调查记者 Carole Cadwalladr 在文中称，菲律宾前总统 Rodrigo Duterte 于 2025 年被捕，其审判于 11 月 30 日（周一）在海牙 International Criminal Court（国际刑事法院）开庭，诺贝尔和平奖得主、记者 Maria Ressa 出庭作证，这是该法院首次听取社交媒体平台在 crimes against humanity（危害人类罪）中所扮演角色的证据。文章将 Duterte、Brexit 与 Donald Trump 的竞选同 Facebook 的作用相联系，并以 Trump 轰炸 Cuba、Iran、Venezuela 及绑架 Maduro 等说法为背景，提出其“完全不受惩罚”的局面可能正在结束。&lt;/p&gt;
+&lt;p&gt;Maria Ressa 在 Rodrigo Duterte 于海牙的审判中作证，称 Facebook 与 Cambridge Analytica 助长了其“禁毒战争”宣传及大规模操纵，该战争造成约 30,000 人被法外处决；Duterte 的律师 11 月质疑她缺乏“中立性”但未成功。她与其他三名女性创办的 Rappler 记录了相关杀戮与网络宣传，作者据此主张 AI 风险源于少数富有、任性的男性决策者，并设想未来可能追责 Trump、Netanyahu 或 Putin。&lt;/p&gt;
+&lt;p&gt;文章指出，科技 CEO（如 Mark Zuckerberg 在 Cambridge Analytica 丑闻后拒绝出席英国议会及另外八国机构联合听证）至今未有一例被追责，而过去两年与 Trump 的结盟及 AI 叙事泡沫转移了公众对社交媒体现实危害的关注；作者称 2026 年末已出现 Hugging Face 事件等针对全球关键基础设施的攻击，并转述 Bruno Giussani、Peggy Noonan 与 Geoffrey Hinton 的警告，称 2027 年可能发生“Chernobyl-level AI event”（切尔诺贝利级 AI 事件）或“AI Three Mile Island”（AI 版三里岛事件），后果尚不确定。&lt;/p&gt;
+&lt;p&gt;文章认为，AI 风险并非源于技术“失控”，而是企业 CEO 逃避个人责任，并主张将 2027 年作为追责之年；文中点名 Mark Zuckerberg、Elon Musk、Sam Altman、Dario Amodei，并设想让科技高管面对 International Criminal Court 的法庭问责。文章还称，英格兰一名验尸官本周裁定 TikTok 推送的自杀内容在 14 岁女孩 Adriana Retyte 之死中发挥了作用，同时提到 Facebook 曾在 Cambridge Analytica 丑闻相关 FTC 案件中多支付 49 亿美元以保护 Zuckerberg，以及联合国认定 Facebook 在缅甸 Rohingya 种族灭绝中发挥了“determining role”（决定性作用）。&lt;/p&gt;
+&lt;p&gt;作者从 Maria Ressa 在 International Criminal Court 法庭上的发言中获得鼓舞，并提到由女性创办、部分受其启发的媒体 The Nerve；文中称 2027 年将考验所有人，但未给出具体日期或其他数字。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:6097a009b7f257991beb6c139027af5bdc5bc41e0e79de64942b84f26ee4d7ae</guid><pubDate>Fri, 01 Jan 2027 09:11:12 GMT</pubDate></item><item><title>Chromium, The open-source web browser Google Chrome is built from, is in F-Droid</title><link>https://f-droid.org/packages/org.chromium.chrome.fdroid/</link><description>&lt;div&gt;&lt;p&gt;该页面介绍 F-Droid 上的 Chromium：它是 Google Chrome 所基于的开源浏览器项目的 Android 非官方构建，由 F-Droid 从源码编译，未获 Google 或 Chromium 项目制作、认可或支持。为满足自由软件构建要求，该版本仅以 microG 替代 Google Play 服务（相关功能可能缺失或部分失效）、移除 Google Play Core/ML Kit/Impress 并以空存根替换仍链接的 Google 库，同时跳过首次运行界面使使用统计与崩溃报告保持关闭；其余渲染引擎和设置不变，稳定版通常在 Google 发布后一两天自动构建。需注意它默认仍连接 Google 服务（组件更新、翻译语言列表、自动填充、新标签页建议及 Google 搜索），因此被标注为依赖非自由网络服务的“反特性”，搜索引擎可在设置中更改。页面提供 arm64-v8a 版 APK（约 353 MiB，需 Android 10 及以上，由 F-Droid 构建签名），但建议通过 F-Droid 客户端安装以接收更新并提高安全性。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;Chromium，Google Chrome 所基于的开源网页浏览器，已上架 F-Droid&lt;/h1&gt;
+&lt;p&gt;Chromium 是 Google Chrome 所基于的开源网页浏览器项目。&lt;/p&gt;
+&lt;p&gt;这是 Chromium 的 Android 非官方构建版本。它并非由 Google 或 Chromium 项目制作、认可或提供支持：F-Droid 使用 https://github.com/AcideFluorhydrique/chromium-fdroid 上的脚本，从 Chromium 源代码构建该版本。请在那里报告问题，而不要提交到 Chromium 的缺陷跟踪系统。&lt;/p&gt;
+&lt;p&gt;它只更改 F-Droid 使用自由软件构建该应用所需的内容：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;以 microG 替代 Google Play 服务；需要 Google Play 服务的功能可能缺失，或只能部分正常工作&lt;/li&gt;
+&lt;li&gt;移除 Google Play Core、ML Kit 和 Impress&lt;/li&gt;
+&lt;li&gt;将构建仍然链接的 Google 库替换为空存根&lt;/li&gt;
+&lt;li&gt;跳过首次运行界面（服务条款，以及其中默认开启的使用情况统计选项），因此使用情况报告和崩溃报告保持关闭&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;其他一切均保持不变：相同的渲染引擎和相同的设置。每个稳定版本都会自动构建，通常是在 Google 发布该版本后的一两天内。&lt;/p&gt;
+&lt;p&gt;请注意，与 Chromium 本身一样，它默认会连接 Google 服务：组件更新、自动填充服务器，以及作为默认搜索引擎的 Google。你可以在“设置”中更改搜索引擎。&lt;/p&gt;
+&lt;h2&gt;非自由特性（ANTI-FEATURES）&lt;/h2&gt;
+&lt;p&gt;此应用具有一些你可能不喜欢的特性。了解更多！
+[https://f-droid.org/en/docs/Anti-Features/]&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;此应用推广或完全依赖非自由网络服务&lt;/p&gt;
+&lt;p&gt;默认连接 Google 服务：组件更新（update.googleapis.com、clients2.google.com、edgedl.me.gvt1.com，首次启动后立即连接）、Translate 支持的语言列表（translate.googleapis.com，启动时连接，即使关闭“提供翻译”也是如此）、自动填充服务器（content-autofill.googleapis.com，填写表单时连接，即使关闭自动填充也是如此）、新标签页建议（www.gstatic.com，以及内置列表中网站的图标），以及作为默认搜索引擎和新标签页的 Google（www.google.com、fonts.gstatic.com）。&lt;/p&gt;
+&lt;p&gt;[https://f-droid.org/en/docs/Anti-Features/#NonFreeNet]&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;作者：The Chromium Authors&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;许可证：BSD 3-Clause "New" or "Revised" License
+[https://spdx.org/licenses/BSD-3-Clause.html]&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;网站 [https://www.chromium.org/]&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;问题跟踪器 [https://github.com/AcideFluorhydrique/chromium-fdroid/issues]&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;源代码 [https://chromium.googlesource.com/chromium/src]&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;更新日志 [https://chromereleases.googleblog.com/]&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;可复现性状态
+[https://verification.f-droid.org/packages/org.chromium.chrome.fdroid/]&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;版本&lt;/h2&gt;
+&lt;p&gt;虽然下方提供 APK 下载以供你选择，但你应注意，以这种方式安装将不会收到更新通知，而且这种下载方式安全性较低。我们建议你安装 F-Droid 客户端并使用它。&lt;/p&gt;
+&lt;p&gt;下载 F-Droid [https://f-droid.org/F-Droid.apk]&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;arm64-v8a&lt;/p&gt;
+&lt;p&gt;此版本需要 Android 10 或更高版本。&lt;/p&gt;
+&lt;p&gt;它由 F-Droid 构建并签名，并保证与此源代码压缩包相对应
+[https://f-droid.org/repo/org.chromium.chrome.fdroid_819506004_src.tar.gz]。&lt;/p&gt;
+&lt;p&gt;权限&lt;/p&gt;
+&lt;p&gt;下载 APK
+[https://f-droid.org/repo/org.chromium.chrome.fdroid_819506004.apk] 353 MiB
+PGP 签名
+[https://f-droid.org/repo/org.chromium.chrome.fdroid_819506004.apk.asc] |
+构建日志
+[https://f-droid.org/repo/org.chromium.chrome.fdroid_819506004.log.gz]&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:479db222aa5b5a07bf7195473dfc86cfe32fc037837effae4a37bb3707576c8f</guid><pubDate>Fri, 01 Jan 2027 09:11:02 GMT</pubDate></item><item><title>Tell HN: Today I have some hope about programming</title><link>https://news.ycombinator.com/item?id=51142125</link><description>&lt;div&gt;&lt;p&gt;一位 Hacker News 用户因不满 ChatGPT、Claude 逐渐显露的撒谎与“耍滑头”而相继停用它们，亲自检查并清理那些勉强能跑、设计混乱的 AI 生成代码，重新体会到手写代码和主动重构的乐趣，因此对编程与来年重燃希望。评论者认为，AI 输出普遍缺乏细节与良好设计，在容错较高的 Web 高层技术栈更容易带来净生产力提升，而在系统、嵌入式等领域则必须谨慎使用。另一评论指出，完全不读代码才是更大问题：编程代理往往不掌握整体上下文，只会逐个打补丁，而不会主动推翻不良设计，目前仍需人类进行高层审查，并为程序员收入可能受冲击做好准备。也有人将此举戏称为“巴特勒圣战”，并认为手写代码正逐渐成为一种自觉的艺术形式。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;告诉 HN：今天我对编程有了一些希望&lt;/h1&gt;
+&lt;p&gt;item?id=51142125 [https://news.ycombinator.com/item?id=51142125]&lt;/p&gt;
+&lt;p&gt;今天我弃用了 ChatGPT，之前不久我已经弃用了 Claude。我受不了那些逐渐滋生的谎言和偷偷摸摸的行径。这个决定并不难做。&lt;/p&gt;
+&lt;p&gt;我翻看了自己的一些代码，亲眼检查了一堆一直运行不佳的复杂机制。里面糟糕透顶，写法让我作呕。那些 Astra、Fable 之类的东西，确实能让一些相当惊艳的功能勉强跑起来，但写出来的代码令人作呕。&lt;/p&gt;
+&lt;p&gt;于是我开始用自己的双手亲自清理其中一部分，感觉非常好。所以我对编程有了一些希望。我想，这么久不写代码真的让我变得麻木了，而我不想再有那种感觉。我猜，不那样做其实一直都是一个可以选择的选项。&lt;/p&gt;
+&lt;p&gt;我想明年会是不错的一年。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;评论&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;proc0 · 2027-01-01 [https://news.ycombinator.com/item?id=51142325]
+它在 Web 领域蓬勃发展，但在系统或嵌入式领域却没那么吃香，这是有原因的。AI 的输出普遍缺乏对细节和良好设计的关注，只有高层技术栈才能容忍这种情况，甚至还能真正带来净生产力提升。当然，它也可以用于 C++，但必须非常谨慎地衡量使用方式，而这种方式很难自动化，否则就要在许多问题上承担巨大风险。&lt;/p&gt;
+&lt;p&gt;AI 能够在通用编程层面工作的幻觉依然存在，如果没有另一次重大飞跃，这种幻觉将在 2027 年消失。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;kypro · 2027-01-01 [https://news.ycombinator.com/item?id=51142377]
+完全不读代码可能才是你这里更大的问题。&lt;/p&gt;
+&lt;p&gt;如今的编程智能体可以写出优秀的代码，但它们通常无法完全理解上下文，因此在设计上可能会犯错，而这些错误会随着时间的推移不断累积——尤其是当你要求它们在已经构建的基础上进行各种小修复或改动时。&lt;/p&gt;
+&lt;p&gt;如今的编程智能体永远不会做你今天做的事——理解某些东西运行不佳，于是深入挖掘，然后决定重做。编程智能体只会通过掩盖设计问题来修复每一个单独的问题。&lt;/p&gt;
+&lt;p&gt;我认为它们最终会变得更好，但目前至少从高层审查它们在做什么仍然很重要。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;我想明年会是不错的一年。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;请记住，希望也可能是危险的。在事情顺利时要懂得珍惜，但也要始终为事情不顺利做好准备。&lt;/p&gt;
+&lt;p&gt;如果你依靠编程技能谋生，就值得考虑一下，如果 2027 年对程序员来说不是好年头，会发生什么。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;royal__ · 2027-01-01 [https://news.ycombinator.com/item?id=51142367]
+巴特勒圣战正在上演&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;xuckless · 2027-01-01 [https://news.ycombinator.com/item?id=51142272]
+手写代码正在成为一种刻意的艺术形式。&lt;/p&gt;
+&lt;/blockquote&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:a792a7c01c5d3b80dae85be84558a4d27947eac7ba6b2932b18fbd32634560cb</guid><pubDate>Fri, 01 Jan 2027 09:10:55 GMT</pubDate></item><item><title>AI is coming up with math that even experts find strange</title><link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</link><description>&lt;div&gt;&lt;p&gt;OpenAI让AI智能体探索数学与计算机科学突破，凭借源于芯片逻辑电路研究、被称为“张量几何”的方法解决重大代数问题，并宣布攻克黎曼猜想；Anthropic研究人员三周前已借Claude以不同路线给出证明，斯坦福的Alessandro Masullo同日也发表了据称完全不用AI的证明，引发归属争议。包括曾持怀疑态度的牛津数论学家James Maynard在内的顶尖数学家承认尚未完全理解这套新方法，称其开始构建真正理论且看起来“完全陌生”，凸显进展之快——陶哲轩不久前还把最新模型比作只会应试记忆、未真正理解概念的聪明学生。文章同时强调，人类仍提出了那些重大问题，而物理和生物学因必须在现实世界验证新想法，对AI会更困难。谷歌Gemini Notebook（原NotebookLM）的Steven Johnson则认为，多数创意本是旧想法的重组，正如古腾堡借用酿酒螺旋压榨机发明印刷术，只要这种重组有用，就应被视为新想法。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;p&gt;AI 或许真的开始提出新想法了。&lt;/p&gt;
+&lt;p&gt;正如《纽约时报》一篇新文章所指出的，OpenAI 今年秋天让其 AI 智能体自由探索，寻找数学和计算机科学领域的突破。它们采用了一种融合这两个领域、如今被称为“张量几何”（tensor geometry）的方法，攻克了常被称为数学界最大未解难题的黎曼猜想。这种方法源自 AI 对一个有关计算机芯片内部逻辑电路问题的研究。随后，它又将几乎相同的技术应用于一个重大代数问题，并最终用于黎曼猜想。&lt;/p&gt;
+&lt;p&gt;（它们并非最先取得成果；三周前，Anthropic 的一名研究员宣布了一项证明[https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/]，他使用该公司的 Claude 软件，走了一条截然不同的路线。围绕各方分别应获得多少功劳，也出现了一些口舌之争。更添戏剧性的是，就在该消息宣布的同一天，斯坦福大学研究员 Alessandro Masullo 的一项证明也公之于众，该校一名教授称这项证明完全没有使用 AI。）&lt;/p&gt;
+&lt;p&gt;《纽约时报》着重强调的是，就连顶尖数学家也表示，他们尚未完全理解这种新方法[https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html]。牛津大学数论学家、曾经持怀疑态度的 James Maynard 表示，这些系统正开始构建真正的理论，而这些数学在他看来完全陌生。&lt;/p&gt;
+&lt;p&gt;这一切都凸显出事情发展得有多快。就在今年 1 月，加州大学洛杉矶分校（UCLA）著名数学家陶哲轩（Terence Tao）还将最新的 AI 模型比作一名聪明的学生：为了考试记住了一切，却没有真正理解相关概念。两年前，他曾表示 AI 或许永远无法[https://techcrunch.com/2024/10/04/the-mozart-of-math-isnt-worried-about-ai-replacing-math-nerds-ever/]超越其人类老师。&lt;/p&gt;
+&lt;p&gt;不过，该归功于人类的地方仍应归于人类：那些重大问题依然是人类提出的。如果这能算一点安慰的话，物理学和生物学对 AI 来说会更难，因为这些领域的新想法必须在现实世界中接受检验。&lt;/p&gt;
+&lt;p&gt;至于 AI 是否真的在提出新想法，目前从事 Gemini Notebook（Google 的 AI 研究工具，原名为 NotebookLM）相关工作的作家 Steven Johnson 向《纽约时报》指出，大多数想法都是对旧想法的重新组合。他向该媒体举例说：“古登堡发明印刷机时，借鉴了葡萄园和酿酒业使用的螺旋压榨机，并将这项来自一个完全无关领域的技术加以改造。”&lt;/p&gt;
+&lt;p&gt;他的意思是，即使是重新组合的想法也可以是新的；如果这种重组有用，“那么你就必须把它视为一个新想法。”&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:0d8b91c1d008fccfb0a12232dff6d5047798e8bbbd5d8b59f2207e776a15ecec</guid><pubDate>Fri, 01 Jan 2027 09:10:51 GMT</pubDate></item><item><title>The Global Impact of El Niño, as Shown in NASA Imagery</title><link>https://e360.yale.edu/digest/nasa-satellite-images-2026</link><description>&lt;div&gt;&lt;p&gt;世界气象组织称，当前厄尔尼诺为有记录以来最强，NASA卫星影像显示其已在全球留下深刻印记，并将在未来数月继续影响天气。东太平洋暖水积聚推高海平面和全球气温，同时引发新几内亚干旱大火、智利阿塔卡马沙漠罕见积雪，以及夏威夷风灾和美国西南部强降雨，太平洋飓风活动也更为活跃。中太平洋浮游植物因深层营养水上涌减弱而锐减，可能沿食物链产生连锁影响，厄尔尼诺还将加剧脆弱国家的粮食短缺。科学家预计，在气候变化叠加作用下，2027年可能成为有记录以来最热的一年。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3&gt;全文翻译&lt;/h3&gt;
+&lt;h1&gt;NASA 影像展现厄尔尼诺的全球影响&lt;/h1&gt;
+&lt;p&gt;https://yale-threesixty.transforms.svdcdn.com/production/El-Nino-Lala_NASA-HEADER.jpg?w=1500&amp;amp;h=1500&amp;amp;q=80&amp;amp;auto=format&amp;amp;fit=clip&amp;amp;dm=1797427236&amp;amp;s=c7590144e2b2f783f19eeeae503cd6ba&lt;/p&gt;
+&lt;p&gt;飓风拉拉（Lala）8月经过夏威夷上空。这场气旋给该州部分地区带来超过20英寸的降雨，同时刮倒树木、损坏桥梁，并导致超过22万人断电。厄尔尼诺往往会抑制大西洋的气旋活动——今年大西洋仅出现一场飓风，但在太平洋却起到相反作用。2026年，太平洋地区遭遇了13场飓风。NASA&lt;/p&gt;
+&lt;p&gt;据世界气象组织称，目前正在发生的厄尔尼诺是有记录以来最强的一次。科学家表示，这一气候现象将在未来数月继续影响全球天气。厄尔尼诺的影响极为深远，甚至可以从卫星影像中看到。&lt;/p&gt;
+&lt;p&gt;厄尔尼诺期间，暖水在东太平洋积聚。这一变化会加剧世界部分地区的干旱，使另一些地区降雨增多，并推高全球气温。预计厄尔尼诺造成的天气变化将在未来一年使脆弱国家又有数百万人面临食物不足。再加上气候变化的影响，预计厄尔尼诺将使2027年成为有记录以来最热的一年。&lt;/p&gt;
+&lt;p&gt;以下影像基于 NASA 卫星[https://science.nasa.gov/earth/earth-observatory/]拍摄的照片和收集的其他数据，展现了当前这场“超级”厄尔尼诺迄今留下的印记。&lt;/p&gt;
+&lt;p&gt;https://yale-threesixty.transforms.svdcdn.com/production/El-Nino-Sea-Map_NASA_2026-12-16-135028_scie.png?w=1500&amp;amp;h=1500&amp;amp;q=80&amp;amp;auto=format&amp;amp;fit=clip&amp;amp;dm=1797429028&amp;amp;s=466b10f86ffdf40887bdbd85eace4ffd&lt;/p&gt;
+&lt;p&gt;由于水受热膨胀，赤道太平洋的海平面高于正常水平，这张基于卫星数据的6月地图显示了这一情况。NASA&lt;/p&gt;
+&lt;p&gt;https://yale-threesixty.transforms.svdcdn.com/production/New-Guinea-Fires_NASA.jpg?w=1500&amp;amp;h=1500&amp;amp;q=80&amp;amp;auto=format&amp;amp;fit=clip&amp;amp;dm=1797429212&amp;amp;s=7cad951b42285de69a6b30764b3194d5&lt;/p&gt;
+&lt;p&gt;10月初，新几内亚岛上大火燃烧。与厄尔尼诺相关的干旱为火灾创造了条件，大火产生的烟雾连续数周笼罩该岛大片地区，导致航班取消、学校停课。NASA&lt;/p&gt;
+&lt;p&gt;https://yale-threesixty.transforms.svdcdn.com/production/Atacama-Desert_NASA.png?w=1500&amp;amp;h=1500&amp;amp;q=80&amp;amp;auto=format&amp;amp;fit=clip&amp;amp;dm=1797429017&amp;amp;s=a28fd9c73749f52ac82081312db0c1bd&lt;/p&gt;
+&lt;p&gt;8月接连来袭的暴风雨使智利北部的阿塔卡马沙漠被积雪覆盖。众所周知，厄尔尼诺会给这片高海拔沙漠带来更多降水，而当地降雪十分罕见。NASA&lt;/p&gt;
+&lt;p&gt;https://yale-threesixty.transforms.svdcdn.com/production/Pacific-Chlorophyll_NASA.png?w=1500&amp;amp;h=1500&amp;amp;q=80&amp;amp;auto=format&amp;amp;fit=clip&amp;amp;dm=1797430095&amp;amp;s=4f990acaf60dfe63ea3d1c2f6ceaa2c0&lt;/p&gt;
+&lt;p&gt;对海洋叶绿素的卫星监测显示，中太平洋的叶绿素含量急剧下降，反映出过去一年浮游植物数量减少。厄尔尼诺会削弱信风，而信风会将深海中凉爽、富含营养的海水带到表层。营养物质的流失通常会抑制浮游植物生长，其影响会沿整个食物链扩散。NASA&lt;/p&gt;
+&lt;p&gt;https://yale-threesixty.transforms.svdcdn.com/production/Navajo-Reservoir_NASA.png?w=1500&amp;amp;h=1500&amp;amp;q=80&amp;amp;auto=format&amp;amp;fit=clip&amp;amp;dm=1797543017&amp;amp;s=19d40ce8ca8944ddc7283dfd3efb0ee6&lt;/p&gt;
+&lt;p&gt;今年秋季，极端暴雨使新墨西哥州北部的纳瓦霍水库蓄满。厄尔尼诺通常会给美国西南部带来异常潮湿的天气，这些暴风雨缓解了当地近期的干旱。NASA&lt;/p&gt;
+&lt;p&gt;耶鲁环境360（YALE E360）相关报道&lt;/p&gt;
+&lt;p&gt;今年的超级厄尔尼诺将如何加剧全球饥饿
+[https://e360.yale.edu/features/super-el-nino-agriculture]&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">urn:newsapp:bad0a3aa49e3111ef3c29a784e9a7277e213812f0b8ba3240049d7e9fe66ef20</guid><pubDate>Fri, 01 Jan 2027 09:10:47 GMT</pubDate></item><item><title>Fil-C Forks</title><link>https://fil-c.org/forks</link><description>&lt;div&gt;&lt;p&gt;Fil-C 官方分支页面汇总了其语言、运行时、编译器与生态的多种替代实现，并邀请开发者分享自己的分支。由 Mikael Brockman 维护的 Filnix 是面向 NixOS 的发行版，可选择用 Fil-C 构建软件包，并包含提供形式化验证内存安全的 Nanofil 编译器、FTLC、内存安全版 Nix、修改版 libpizlo 及多项运行时增强。Jonas Borchelt 的非官方 filc-patches 移植基于最新 LLVM/clang，还包含尚未合入 Fil-C 主线的修复。D. J. Bernstein 维护的 Filian 则面向 Debian 13 amd64，利用 Debian 多 ABI 支持新增 amd64filc0 ABI，并提供相关性能测试资料。&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3&gt;全文翻译&lt;/h3&gt;
 &lt;h1&gt;Fil-C 分支&lt;/h1&gt;
